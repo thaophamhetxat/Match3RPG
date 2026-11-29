@@ -101,18 +101,35 @@ namespace Match3RPG.UI
             SetText(ultimateText, $"{ultimateValue} / 100");
         }
 
-        static void SetHealth(Slider slider, int remaining, int max, TMP_Text valueText,
-            TMP_Text segmentText)
+        public static void CalculateHealthSegment(int remaining, int max,
+            out int displayedValue, out int segmentMax, out int segmentCount)
         {
             int safeMax = Mathf.Max(0, max);
             int safeRemaining = safeMax > 0 ? Mathf.Clamp(remaining, 0, safeMax) : 0;
             bool split = safeMax > HpSegmentSize;
-            int segmentCount = split ? Mathf.FloorToInt(safeRemaining / (float)HpSegmentSize) : 0;
+            segmentCount = split ? Mathf.FloorToInt(safeRemaining / (float)HpSegmentSize) : 0;
+            if (!split)
+            {
+                displayedValue = safeRemaining;
+                segmentMax = safeMax;
+                return;
+            }
+
             int segmentValue = safeRemaining % HpSegmentSize;
             if (segmentValue == 0 && safeRemaining > 0)
                 segmentValue = HpSegmentSize;
-            int segmentMax = split ? HpSegmentSize : safeMax;
-            int displayedValue = split ? segmentValue : safeRemaining;
+
+            int topSegmentBase = ((safeMax - 1) / HpSegmentSize) * HpSegmentSize;
+            int topSegmentSize = safeMax - topSegmentBase;
+            segmentMax = safeRemaining > topSegmentBase ? topSegmentSize : HpSegmentSize;
+            displayedValue = segmentValue;
+        }
+
+        static void SetHealth(Slider slider, int remaining, int max, TMP_Text valueText,
+            TMP_Text segmentText)
+        {
+            CalculateHealthSegment(remaining, max, out int displayedValue, out int segmentMax,
+                out int segmentCount);
 
             Set(slider, displayedValue, segmentMax);
             SetText(valueText, $"{displayedValue} / {segmentMax}");

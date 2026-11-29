@@ -34,6 +34,7 @@ namespace Match3RPG.Battle
             CheckSoulLevelRules();
             CheckSoulBurnRules();
             CheckBossStatsScaling();
+            CheckHealthSegmentDisplay();
             CheckRageHud();
             Debug.Log("Battle HUD Rage and Soul HP regression checks passed.");
         }
@@ -90,6 +91,7 @@ namespace Match3RPG.Battle
             CheckBossMoveUsesBoardPipeline();
             CheckBossDamageAndBattleEnd();
             CheckBossStatsScaling();
+            CheckHealthSegmentDisplay();
             CheckSoulBurnRules();
             CheckCharacterAnimationPositions();
             CheckHeroScaleTransitions();
@@ -3469,6 +3471,30 @@ namespace Match3RPG.Battle
                 UnityEngine.Object.DestroyImmediate(battleObject);
                 UnityEngine.Object.DestroyImmediate(victoryObject);
             }
+        }
+
+        [MenuItem("Tools/Match3RPG/Run health segment display check")]
+        public static void CheckHealthSegmentDisplay()
+        {
+            VerifyHealthSegment(11500, 11500, 1500, 1500, 1);
+            VerifyHealthSegment(11000, 11500, 1000, 1500, 1);
+            VerifyHealthSegment(10500, 11500, 500, 1500, 1);
+            VerifyHealthSegment(10000, 11500, 10000, 10000, 1);
+            VerifyHealthSegment(5000, 11500, 5000, 10000, 0);
+            VerifyHealthSegment(0, 11500, 0, 10000, 0);
+            VerifyHealthSegment(10000, 10000, 10000, 10000, 0);
+            VerifyHealthSegment(20000, 20000, 10000, 10000, 2);
+            Debug.Log("Health segment display formula check passed.");
+        }
+
+        static void VerifyHealthSegment(int remaining, int max, int expectedValue,
+            int expectedSegmentMax, int expectedSegmentCount)
+        {
+            BattleHUD.CalculateHealthSegment(remaining, max, out int displayedValue,
+                out int segmentMax, out int segmentCount);
+            Require(displayedValue == expectedValue && segmentMax == expectedSegmentMax
+                && segmentCount == expectedSegmentCount,
+                $"Health segment ({remaining}/{max}) expected {expectedValue}/{expectedSegmentMax} (seg {expectedSegmentCount}), got {displayedValue}/{segmentMax} (seg {segmentCount}).");
         }
 
         [MenuItem("Tools/Match3RPG/Run boss stats formula check")]

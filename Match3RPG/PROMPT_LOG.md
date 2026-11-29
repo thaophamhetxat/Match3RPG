@@ -413,3 +413,18 @@
   - Thêm check `CheckBossStatsScaling()` kiểm tra 3 mốc R01S01 / R01S10 / R05S10 (chưa chạy được trong Unity Editor từ CLI; cần chạy menu `Tools/Match3RPG/Run boss stats formula check` trong Unity Editor).
 - **Chờ Play-test:** (1) R01S01: boss HP 10000, 1 Match-3 boss trừ ~126 máu hero (~25%) — trận đầu có gắt quá không? (2) R01S10: boss đi trước (Speed 29), boss né ~10–15% đòn hero, boss crit ngẫu nhiên ~14.5% với ×2.18. (3) R05S10: boss HP 22750, boss né ~30–35% đòn hero, boss crit ~34.5% với ×2.98 — trận có quá dài/khó không? (4) Hero né boss tối đa 10% (nhánh nước max) — đúng thiết kế mới. (5) Boss Thiêu Hồn (184) vẫn hoạt động với HP mới (vào Thiêu Hồn ở HP 0, rút 2%/giây, Soul 0 = thắng). (6) Boss crit khi nộ đầy vẫn ×(critDamage mới) — kiểm tra text "Critical" xuất hiện đúng tần suất.
 - **Lỗi (nếu fail):** Không có.
+
+
+## Prompt 186 — 2026-11-29 — commit (xem ntfy / git log)
+- **Build:** `Assembly-CSharp.csproj` exit 0 (14 warning, 0 error); `Assembly-CSharp-Editor.csproj` exit 0 (28 warning, 0 error).
+- **File đã đổi:**
+  - `Match3RPG/Assets/Scripts/UI/BattleHUD.cs` (tách helper pure static `CalculateHealthSegment` và cập nhật `SetHealth` để đoạn lẻ trên cùng có `segmentMax = safeMax - topSegmentBase` khi `safeRemaining > topSegmentBase`, giúp thanh máu hiển thị FULL lúc vào trận và FULL lại khi chuyển xuống đoạn 10000 đầy đủ)
+  - `Match3RPG/Assets/Scenes/RegionMap.unity` (đổi đúng 3 dòng `m_Color` sang `{r: 0, g: 0, b: 0, a: 1}` cho 3 TMP popup: `CombatPower` fileID 1851143329, `BossName` fileID 716416341, `StageLabel` fileID 1899214837)
+  - `Match3RPG/Assets/Scripts/Battle/TurnBattleDebugChecks.cs` (thêm `CheckHealthSegmentDisplay()` với menu `Tools/Match3RPG/Run health segment display check` và gọi từ `RunBattleHudRegressionChecks`/`RunAll`)
+  - `Match3RPG/PROMPT_LOG.md`
+- **Làm được gì:**
+  - Sửa hiển thị thanh máu phân đoạn (> 10000 HP) cho cả boss và hero trong `BattleHUD.SetHealth`: khi đang ở đoạn lẻ trên cùng (vd boss 11500 HP ở Stage 3), `segmentMax` bằng kích thước đoạn lẻ đó (`1500`) để thanh FULL `1500 / 1500` lúc mới vào trận; khi tụt xuống `10000` thì chuyển sang đoạn đầy đủ `10000 / 10000` (FULL lại). Giữ nguyên `HpSegmentSize = 10000`, vòng tròn `segmentCount`, nhánh `max <= 10000`, và `SetSoul`.
+  - Đổi màu 3 chữ trên popup khiêu chiến ở `RegionMap.unity` (`CombatPower`, `BossName`, `StageLabel`) từ trắng sang đen (`git diff` đúng 3 dòng đổi).
+  - Thêm check `CheckHealthSegmentDisplay()` kiểm tra đủ 8 case đoạn máu (chưa chạy được trong Unity Editor từ CLI; cần chạy menu `Tools/Match3RPG/Run health segment display check` trong Unity Editor).
+- **Chờ Play-test:** (1) Vào trận Stage 3 (boss 11500 HP): thanh máu boss FULL, text `"1500 / 1500"`, vòng tròn `"1"`. (2) Đánh boss còn ~11000 HP: thanh ~67%. (3) Boss còn đúng 10000 HP: thanh FULL lại (`10000 / 10000`). (4) Boss còn 5000 HP: thanh 50%. (5) Boss 0 HP: thanh rỗng, trận kết thúc bình thường. (6) Boss R01S01 (10000 HP đúng): thanh hiển thị thường như trước, không đổi. (7) Hero HP > 10000 (level cao): thanh hero cũng FULL lúc vào trận theo cùng luật. (8) Popup khiêu chiến: số lực chiến hero + số lực chiến boss + chữ STAGE đều màu đen, đọc rõ trên nền sáng.
+- **Lỗi (nếu fail):** Không có.
