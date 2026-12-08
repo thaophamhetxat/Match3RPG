@@ -16,6 +16,9 @@
 [Mm]emoryCaptures/
 [Aa]ssets/AssetStoreTools*
 
+# Graphify — đồ thị knowledge graph tự sinh, không commit (tạo lại bằng /graphify .)
+graphify-out/
+
 # File Visual Studio / Rider tự sinh
 .vs/
 *.csproj

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Match3RPG.Campaign.MainProgressCharacterPresentation
   progressBackground: {fileID: 21300000, guid: cb8df2b7fd05d8a4788a080ef081962b, type: 3}
   staticCharacterSprite: {fileID: 3397870785606655110, guid: 245f3c434ea87c84c9d67e22d7248d56, type: 3}
-  baseMeditationScale: 1.1
+  baseMeditationScale: 1.4
   meditationScaleMultiplier: 1.28
-  mainProgressCharacterOffset: {x: 0, y: -140}
-  lotusAnchor: {x: 0.60, y: 0.31}
+  mainProgressCharacterOffset: {x: -48, y: 2}
+  lotusAnchor: {x: 0.6, y: 0.31}

@@ -1,0 +1,1493 @@
+fileFormatVersion: 2
+guid: b878c5705962dd440924626cf70d4bcc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2372753496040468177
+    second: thunder-javelin-sheet_0
+  - first:
+      213: 7869918184615703485
+    second: thunder-javelin-sheet_1
+  - first:
+      213: -857148408509328464
+    second: thunder-javelin-sheet_2
+  - first:
+      213: 3333979564934613435
+    second: thunder-javelin-sheet_3
+  - first:
+      213: -3441831440163239119
+    second: thunder-javelin-sheet_4
+  - first:
+      213: 9169586732266727567
+    second: thunder-javelin-sheet_5
+  - first:
+      213: -6305354327608964368
+    second: thunder-javelin-sheet_6
+  - first:
+      213: -2509235929093709990
+    second: thunder-javelin-sheet_7
+  - first:
+      213: 8279664362739979322
+    second: thunder-javelin-sheet_8
+  - first:
+      213: 6902496567470080062
+    second: thunder-javelin-sheet_9
+  - first:
+      213: 5248896658409076416
+    second: thunder-javelin-sheet_10
+  - first:
+      213: 6783572406666584619
+    second: thunder-javelin-sheet_11
+  - first:
+      213: -5457451922544374216
+    second: thunder-javelin-sheet_12
+  - first:
+      213: 4459860931823068529
+    second: thunder-javelin-sheet_13
+  - first:
+      213: 5929734184948416298
+    second: thunder-javelin-sheet_14
+  - first:
+      213: -2046304238811824859
+    second: thunder-javelin-sheet_15
+  - first:
+      213: 27756946081424199
+    second: thunder-javelin-sheet_16
+  - first:
+      213: 5198545113946941949
+    second: thunder-javelin-sheet_17
+  - first:
+      213: 7585215275395883918
+    second: thunder-javelin-sheet_18
+  - first:
+      213: 5690992877378785686
+    second: thunder-javelin-sheet_19
+  - first:
+      213: 7397894373519826194
+    second: thunder-javelin-sheet_20
+  - first:
+      213: -3275454076544933606
+    second: thunder-javelin-sheet_21
+  - first:
+      213: 6776988572362228753
+    second: thunder-javelin-sheet_22
+  - first:
+      213: -3497008915176728859
+    second: thunder-javelin-sheet_23
+  - first:
+      213: -3791442458898858576
+    second: thunder-javelin-sheet_24
+  - first:
+      213: 4963529926650675725
+    second: thunder-javelin-sheet_25
+  - first:
+      213: 7122883086363985385
+    second: thunder-javelin-sheet_26
+  - first:
+      213: 5350262583536181775
+    second: thunder-javelin-sheet_27
+  - first:
+      213: -1437223006881368794
+    second: thunder-javelin-sheet_28
+  - first:
+      213: 4211954812971891050
+    second: thunder-javelin-sheet_29
+  - first:
+      213: 2999598440957309238
+    second: thunder-javelin-sheet_30
+  - first:
+      213: -2523705881182611995
+    second: thunder-javelin-sheet_31
+  - first:
+      213: 716901196103653668
+    second: thunder-javelin-sheet_32
+  - first:
+      213: -8721379083906261653
+    second: thunder-javelin-sheet_33
+  - first:
+      213: -2191960214821526051
+    second: thunder-javelin-sheet_34
+  - first:
+      213: -160718890830033943
+    second: thunder-javelin-sheet_35
+  - first:
+      213: -3207306075934613498
+    second: thunder-javelin-sheet_36
+  - first:
+      213: -8858382802640735965
+    second: thunder-javelin-sheet_37
+  - first:
+      213: -1628595550200928674
+    second: thunder-javelin-sheet_38
+  - first:
+      213: -4442329503895485945
+    second: thunder-javelin-sheet_39
+  - first:
+      213: -8992819732829132520
+    second: thunder-javelin-sheet_40
+  - first:
+      213: 5383449271755161872
+    second: thunder-javelin-sheet_41
+  - first:
+      213: -8085980570055950111
+    second: thunder-javelin-sheet_42
+  - first:
+      213: 1387346298853201917
+    second: thunder-javelin-sheet_43
+  - first:
+      213: -8830621639583863778
+    second: thunder-javelin-sheet_44
+  - first:
+      213: -1896256555883639187
+    second: thunder-javelin-sheet_45
+  - first:
+      213: 7567822487496692620
+    second: thunder-javelin-sheet_46
+  - first:
+      213: -3447484447405278664
+    second: thunder-javelin-sheet_47
+  - first:
+      213: 5924701485930640793
+    second: thunder-javelin-sheet_48
+  - first:
+      213: -5539628717378813246
+    second: thunder-javelin-sheet_49
+  - first:
+      213: 2828097001984226808
+    second: thunder-javelin-sheet_50
+  - first:
+      213: 1459503344370838795
+    second: thunder-javelin-sheet_51
+  - first:
+      213: -4913230455048269755
+    second: thunder-javelin-sheet_52
+  - first:
+      213: 3865260276699951432
+    second: thunder-javelin-sheet_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3084
+        width: 136
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1deee07bbb6bde020800000000000000
+      internalID: 2372753496040468177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 2987
+        width: 183
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3f76d64e0973d60800000000000000
+      internalID: 7869918184615703485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 3068
+        width: 161
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b39207501cca14f0800000000000000
+      internalID: -857148408509328464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 2990
+        width: 180
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9c65800cca44e20800000000000000
+      internalID: 3333979564934613435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 3070
+        width: 177
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b8c407a882c30d0800000000000000
+      internalID: -3441831440163239119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 2994
+        width: 176
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88a4e9ec8ae04f70800000000000000
+      internalID: 9169586732266727567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 3068
+        width: 213
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa45ef65a1ee78a0800000000000000
+      internalID: -6305354327608964368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 3033
+        width: 135
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fd8bc87376d2dd0800000000000000
+      internalID: -2509235929093709990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 3042
+        width: 249
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34d390ded647e270800000000000000
+      internalID: 8279664362739979322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 3050
+        width: 96
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30486f9e089acf50800000000000000
+      internalID: 6902496567470080062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2406
+        y: 3188
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6353373b3d7d840800000000000000
+      internalID: 5248896658409076416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 3012
+        width: 299
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22e087b927142e50800000000000000
+      internalID: 6783572406666584619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 3023
+        y: 3006
+        width: 313
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e48f9246c3344b0800000000000000
+      internalID: -5457451922544374216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2510
+        width: 330
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175e4fc53eb94ed30800000000000000
+      internalID: 4459860931823068529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 2476
+        width: 347
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f375af2d5aa4250800000000000000
+      internalID: 5929734184948416298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 2462
+        width: 352
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dbe37f2211a93e0800000000000000
+      internalID: -2046304238811824859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 2458
+        width: 334
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743ab3f9bcc926000800000000000000
+      internalID: 27756946081424199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 2438
+        width: 336
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df966a1fc31f42840800000000000000
+      internalID: 5198545113946941949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 2597
+        y: 1433
+        width: 428
+        height: 1347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83a6d2da19144960800000000000000
+      internalID: 7585215275395883918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 3093
+        y: 1433
+        width: 435
+        height: 1340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691d07baed77afe40800000000000000
+      internalID: 5690992877378785686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 955
+        width: 444
+        height: 1436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d928bacb99aa660800000000000000
+      internalID: 7397894373519826194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 955
+        width: 427
+        height: 1436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a112f691fdf3b82d0800000000000000
+      internalID: -3275454076544933606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 955
+        width: 426
+        height: 1436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11448865333bc0e50800000000000000
+      internalID: 6776988572362228753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 955
+        width: 409
+        height: 1436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6548a6be0287fc0800000000000000
+      internalID: -3497008915176728859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 955
+        width: 405
+        height: 1436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdfffaeb27126bc0800000000000000
+      internalID: -3791442458898858576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 2690
+        y: 955
+        width: 335
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02c80e9b2002e440800000000000000
+      internalID: 4963529926650675725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 955
+        width: 314
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e50d5bad6099d260800000000000000
+      internalID: 7122883086363985385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 544
+        width: 239
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02ecba0973ff3a40800000000000000
+      internalID: 5350262583536181775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 710
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62531db3a45fd0ce0800000000000000
+      internalID: -1437223006881368794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 566
+        width: 215
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69bf25269ed37a30800000000000000
+      internalID: 4211954812971891050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 710
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6317316b3e6b0a920800000000000000
+      internalID: 2999598440957309238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 585
+        width: 212
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5db8a4fdef9fcd0800000000000000
+      internalID: -2523705881182611995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 708
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4299fcce6d1f2f900800000000000000
+      internalID: 716901196103653668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 591
+        width: 205
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6dde385eef67f680800000000000000
+      internalID: -8721379083906261653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 706
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd526c15cc79491e0800000000000000
+      internalID: -2191960214821526051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 591
+        width: 190
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb8163350305cdf0800000000000000
+      internalID: -160718890830033943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 2794
+        y: 592
+        width: 189
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60027f1fd1c5d73d0800000000000000
+      internalID: -3207306075934613498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 3221
+        y: 593
+        width: 266
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3217b2456c3b01580800000000000000
+      internalID: -8858382802640735965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 703
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56ed7bc9f01669e0800000000000000
+      internalID: -1628595550200928674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 689
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70282194adca952c0800000000000000
+      internalID: -4442329503895485945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 2778
+        y: 685
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819a8975916133380800000000000000
+      internalID: -8992819732829132520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 664
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0114d45079ad5ba40800000000000000
+      internalID: 5383449271755161872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 656
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0ca1d4383d8cf80800000000000000
+      internalID: -8085980570055950111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 638
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7199bbb18d04310800000000000000
+      internalID: 1387346298853201917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 636
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce9bac764537580800000000000000
+      internalID: -8830621639583863778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 639
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ecc8f85b42fa5e0800000000000000
+      internalID: -1896256555883639187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 638
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c831472d47e460960800000000000000
+      internalID: 7567822487496692620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 646
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a79bf19231820d0800000000000000
+      internalID: -3447484447405278664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 638
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995ff1d6c94c83250800000000000000
+      internalID: 5924701485930640793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 637
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2451128094f13b0800000000000000
+      internalID: -5539628717378813246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 2725
+        y: 637
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5fd994d3b6f3720800000000000000
+      internalID: 2828097001984226808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 116
+        width: 187
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0de7b51f82314410800000000000000
+      internalID: 1459503344370838795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 117
+        width: 186
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540973bbee2b0dbb0800000000000000
+      internalID: -4913230455048269755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder-javelin-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 118
+        width: 184
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f02d1eb924a530800000000000000
+      internalID: 3865260276699951432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

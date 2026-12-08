@@ -174,14 +174,14 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: boss1-idle-trimmed_0
+      name: Boss01_Idle_00
       rect:
         serializedVersion: 2
         x: 0
         y: 768
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -189,21 +189,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3910b5537a2e39a498672d5475560584
-      internalID: 5529434878475304815
+      spriteID: 2d51cf4164fe60e49aee55a5f43a9f35
+      internalID: -1238422370
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_1
+      name: Boss01_Idle_01
       rect:
         serializedVersion: 2
         x: 256
         y: 768
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -211,21 +211,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 41aea7bd7ff25d9469c334fa2458712d
-      internalID: -8283853266194892795
+      spriteID: db206a5d78cfbb54aa14b7249481d233
+      internalID: -1863574539
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_2
+      name: Boss01_Idle_02
       rect:
         serializedVersion: 2
         x: 512
         y: 768
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -233,21 +233,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d99f44ef02ab31844964cf7fea45d207
-      internalID: 4963422639910342321
+      spriteID: 0e0c3713a2d45d44dbbf0a39386c8fe4
+      internalID: 338408816
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_3
+      name: Boss01_Idle_03
       rect:
         serializedVersion: 2
         x: 768
         y: 768
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -255,21 +255,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ac1474f008f3d0b4e816616f429dcd7c
-      internalID: -9184381072822829314
+      spriteID: b4c3011f822dd2e47b471d7f66899db4
+      internalID: -635259910
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_4
+      name: Boss01_Idle_04
       rect:
         serializedVersion: 2
         x: 1024
         y: 768
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -277,21 +277,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 318aacd67663a0448863153d3258f6a3
-      internalID: -2288802846653770515
+      spriteID: 49f9ccb708cc34043ba2fc3587215fa7
+      internalID: -956447965
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_5
+      name: Boss01_Idle_05
       rect:
         serializedVersion: 2
         x: 0
         y: 512
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -299,21 +299,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f035f45407ef6c14b83681d1b520a6f5
-      internalID: -3059361243992845508
+      spriteID: e80f7fae3e6e4f14cac684057eced757
+      internalID: -1797184322
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_6
+      name: Boss01_Idle_06
       rect:
         serializedVersion: 2
         x: 256
         y: 512
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -321,21 +321,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3db0a912961f7f499796f544e111195
-      internalID: 6463487467161985182
+      spriteID: 9866c8c7f5e2b4740b9176825276a642
+      internalID: -2005364401
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_7
+      name: Boss01_Idle_07
       rect:
         serializedVersion: 2
         x: 512
         y: 512
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -343,21 +343,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b743c26d2e45b08439787dc9bcca288b
-      internalID: 5145426470634416750
+      spriteID: 49c1acc9414ca4d4492f79c2b248874c
+      internalID: -1002910241
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_8
+      name: Boss01_Idle_08
       rect:
         serializedVersion: 2
         x: 768
         y: 512
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -365,21 +365,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 819c54e93116f8f4f9e37c0d76b67aee
-      internalID: -6649230804351623621
+      spriteID: b943bd9aa86890f45871b0c076defd18
+      internalID: -1347198301
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_9
+      name: Boss01_Idle_09
       rect:
         serializedVersion: 2
         x: 1024
         y: 512
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -387,21 +387,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 56a99604c03e53646adf23e458ea13b0
-      internalID: -3523275875502687055
+      spriteID: 4656bceaf4adaba4c991b5bb7c498f66
+      internalID: -158002720
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_10
+      name: Boss01_Idle_10
       rect:
         serializedVersion: 2
         x: 0
         y: 256
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -409,21 +409,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9352b4dd13aae2041808de1dcc795cb5
-      internalID: -2370150005102620323
+      spriteID: 6d9ba760f1d46ee4180c0aa53cc121e2
+      internalID: 811478175
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_11
+      name: Boss01_Idle_11
       rect:
         serializedVersion: 2
         x: 256
         y: 256
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -431,21 +431,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6b204170ec6574644a446590b1313da3
-      internalID: 183606837008533581
+      spriteID: 927cbd147032331468d0149b36803716
+      internalID: 1564075935
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_12
+      name: Boss01_Idle_12
       rect:
         serializedVersion: 2
         x: 512
         y: 256
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -453,21 +453,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b090b31fc53ce16458c5e8d2a1025599
-      internalID: -7012663056547565716
+      spriteID: c68e1c0af75f82544ac99052c782ba50
+      internalID: 44297947
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_13
+      name: Boss01_Idle_13
       rect:
         serializedVersion: 2
         x: 768
         y: 256
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -475,21 +475,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c2a86d1c715cee041bba45fd894f3189
-      internalID: -8408769864902425457
+      spriteID: 6b87f5b9f4e851c44bf8c83628b5d350
+      internalID: 1927783415
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_14
+      name: Boss01_Idle_14
       rect:
         serializedVersion: 2
         x: 1024
         y: 256
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -497,21 +497,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ba0cb91285223374dac7e96b3ff35675
-      internalID: 4887600057868648125
+      spriteID: 663ce11bd01d93947865cb137d447aad
+      internalID: 1218748695
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_15
+      name: Boss01_Idle_15
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -519,21 +519,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f476dee15a0e1a144a3f5e5a22495edf
-      internalID: 642835939140949679
+      spriteID: 22bb223c9aa6a994f994aa53c704f607
+      internalID: -740419916
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: boss1-idle-trimmed_16
+      name: Boss01_Idle_16
       rect:
         serializedVersion: 2
         x: 256
         y: 0
         width: 256
         height: 256
-      alignment: 7
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -541,8 +541,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8ae8fc7983f0b8c4393fe5437a38c1f2
-      internalID: 3834344747451369201
+      spriteID: a7072c0c48b3bd342b5e34401f5dd82c
+      internalID: -1177057299
       vertices: []
       indices: 
       edges: []
@@ -563,6 +563,23 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      Boss01_Idle_00: -1238422370
+      Boss01_Idle_01: -1863574539
+      Boss01_Idle_02: 338408816
+      Boss01_Idle_03: -635259910
+      Boss01_Idle_04: -956447965
+      Boss01_Idle_05: -1797184322
+      Boss01_Idle_06: -2005364401
+      Boss01_Idle_07: -1002910241
+      Boss01_Idle_08: -1347198301
+      Boss01_Idle_09: -158002720
+      Boss01_Idle_10: 811478175
+      Boss01_Idle_11: 1564075935
+      Boss01_Idle_12: 44297947
+      Boss01_Idle_13: 1927783415
+      Boss01_Idle_14: 1218748695
+      Boss01_Idle_15: -740419916
+      Boss01_Idle_16: -1177057299
       boss1-idle-trimmed_0: 5529434878475304815
       boss1-idle-trimmed_1: -8283853266194892795
       boss1-idle-trimmed_10: -2370150005102620323

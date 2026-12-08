@@ -5,6 +5,9 @@ TextureImporter:
   - first:
       213: -5702116091706209478
     second: 06_sun_spirit_orb_0
+  - first:
+      213: -4915232985319336464
+    second: 06_sun_spirit_orb_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -129,10 +132,10 @@ TextureImporter:
       name: 06_sun_spirit_orb_0
       rect:
         serializedVersion: 2
-        x: 29
-        y: 33
-        width: 197
-        height: 190
+        x: 17
+        y: 23
+        width: 222
+        height: 211
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,6 +146,28 @@ TextureImporter:
       bones: []
       spriteID: a3b00dd20a30ed0b0800000000000000
       internalID: -5702116091706209478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_sun_spirit_orb_1
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 109
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f512c154a599cbb0800000000000000
+      internalID: -4915232985319336464
       vertices: []
       indices: 
       edges: []
@@ -162,6 +187,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       06_sun_spirit_orb_0: -5702116091706209478
+      06_sun_spirit_orb_1: -4915232985319336464
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

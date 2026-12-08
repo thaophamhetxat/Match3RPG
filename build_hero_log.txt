@@ -1,0 +1,2342 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.9f1 (b57deb96f08d) revision 11894251'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 16052 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+[Licensing::IpcConnector] Channel LicenseClient-ADMIN doesn't exist
+Date: 2026-11-20T18:31:01Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 42776)
+
+COMMAND LINE ARGUMENTS:
+G:\Editor\6000.5.9f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+G:\UnityProjects\Match3RPG\Match3RPG
+-executeMethod
+Match3RPG.Editor.CharacterContentBuilder.Build
+-logFile
+G:\UnityProjects\Match3RPG\build_hero_log.txt
+Successfully changed project path to: G:\UnityProjects\Match3RPG\Match3RPG
+G:/UnityProjects/Match3RPG/Match3RPG
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.Failed to start primary listening socket at (0.0.0.0:55504-55512).
+Player connection [27776]  Target information:
+
+Player connection [27776]  * "[IP] 172.24.48.1 [Port] 55511 [Flags] 2 [Guid] 3164170641 [EditorId] 3164170641 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-C54PUKV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27776]  * "[IP] 192.168.1.11 [Port] 55511 [Flags] 2 [Guid] 3164170641 [EditorId] 3164170641 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-C54PUKV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27776] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27776] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN" at "2026-11-20T18:31:02.0557605Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42776, path: "G:/Editor/6000.5.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              5899d3180a644a2c89fdf00aa8f19755
+  Correlation Id:          c46387c9145355c80dbad2d53d2c32c2
+  External correlation Id: 8069322324677475485
+  Machine Id:              9/CVjXZOvzC2bt4MmOClhDGIngU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ADMIN" (connect: 0.57s, validation: 0.09s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ADMIN-notifications" at "2026-11-20T18:31:02.2188638Z"
+[Licensing::Module] Connected to LicensingClient (PId: 42776, launch time: 0.01, total connection time: 0.73s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Package Manager] Connected to IPC stream "Upm-26672" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968486057365-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.79s
+[Licensing::Module] Licensing is initialized (took 0.04s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Active build profile path: `Assets/Settings/Build Profiles/Android™.asset`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+[Licensing::Client] Successfully resolved entitlement details
+Got setting from build profile YAML, name `m_BuildTarget`, value `13`
+Got setting from build profile YAML, name `m_Subtarget`, value `0`
+Initialize engine version: 6000.5.9f1 (b57deb96f08d)
+[Subsystems] Discovering subsystems at path G:/Editor/6000.5.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/UnityProjects/Match3RPG/Match3RPG/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Initialize mono
+Mono path[0] = 'G:/Editor/6000.5.9f1/Editor/Data/Managed'
+Mono path[1] = 'G:/Editor/6000.5.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'G:/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'G:/Editor/6000.5.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56672
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: G:/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: G:/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: G:/Editor/6000.5.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003789 seconds.
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Got setting from build profile YAML, name `m_BuildSubtarget`, value `0`
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.855 seconds
+Domain Reload Profiling: 1646ms
+	BeginReloadAssembly (195ms)
+		CreateAndSetChildDomain (8ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (100ms)
+	LoadAllAssembliesAndSetupDomain (459ms)
+		LoadAssemblies (188ms)
+		AnalyzeDomain (343ms)
+			TypeCache.Refresh (341ms)
+				TypeCache.ScanAssembly (318ms)
+	FinalizeReload (857ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			BeforeProcessingInitializeOnLoad (148ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (410ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 70 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@15.1.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.animation@6d5a363ae647)
+    com.unity.2d.aseprite@5.0.3 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.aseprite@d13865913efa)
+    com.unity.2d.psdimporter@14.0.3 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.psdimporter@5d82044f9e43)
+    com.unity.2d.spriteshape@15.0.3 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.spriteshape@fcb7ec61a58b)
+    com.unity.2d.tilemap.extras@8.0.3 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.tilemap.extras@a80140457adc)
+    com.unity.2d.tooling@3.0.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.tooling@6f06ffb033c0)
+    com.unity.ai.assistant@2.21.0-pre.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ai.assistant@a0bce5f1cc56)
+    com.unity.ai.inference@2.6.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.collab-proxy@2.13.6 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.device-simulator.devices@1.0.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.device-simulator.devices@2af643ceec84)
+    com.unity.ide.rider@3.0.38 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.timeline@1.8.12 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.timeline@8cd8509afae5)
+    com.unity.visualscripting@1.9.12 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.burst@1.8.30 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.burst@2f3d916873ea)
+    com.unity.dt.app-ui@2.1.7 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.dt.app-ui@b097002a00c2)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.2d.common@14.0.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.common@73badf92ba8b)
+    com.unity.searcher@4.9.5 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.test-framework.performance@3.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.sprite@053a968eab56)
+    com.unity.2d.tilemap@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.2d.tilemap@b959501fd678)
+    com.unity.multiplayer.center@1.0.1 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.multiplayer.center@b860850997d0)
+    com.unity.render-pipelines.universal@17.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.render-pipelines.universal@d7774c218bdf)
+    com.unity.test-framework@1.7.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.test-framework@1405238725ab)
+    com.unity.ugui@2.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ugui@1c4864518158)
+    com.unity.modules.accessibility@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.ext.nunit@44f7d31723bd)
+    com.unity.render-pipelines.core@17.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.render-pipelines.core@a4c9a9793789)
+    com.unity.shadergraph@17.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.shadergraph@8d7376ec43ee)
+    com.unity.render-pipelines.universal-config@17.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.render-pipelines.universal-config@fdda01c80fe3)
+    com.unity.collections@6.5.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.collections@ec2c217e4cb2)
+    com.unity.mathematics@1.4.0 (location: G:\UnityProjects\Match3RPG\Match3RPG\Library\PackageCache\com.unity.mathematics@981956d94fb6)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 5.44 ms, found 6 plugins.
+Starting: G:\Editor\6000.5.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1300b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: G:/UnityProjects/Match3RPG/Match3RPG
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 6s525ms
+[1329/1751  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1747/1751  3s] Csc Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\BattleHUDLayoutPreview.cs(96,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\BattleHUDLayoutPreview.cs(96,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\BattleHUDLayoutPreview.cs(199,28): warning CS0618: 'Object.FindFirstObjectByType<T>(FindObjectsInactive)' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\BattleHUDLayoutPreview.cs(263,26): warning CS0618: 'Object.FindFirstObjectByType<T>(FindObjectsInactive)' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\BattleHUDLayoutPreview.cs(419,13): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+
+Assets\Editor\BattleHUDLayoutPreview.cs(502,13): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+
+Assets\Editor\PlayModeHudValidator.cs(95,77): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\PlayModeHudValidator.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[1748/1751  0s] ILPostProcess Library/Bee/artifacts/1300b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1300b0aE.dag/Assembly-CSharp-Editor.dll, with 151 defines and 408 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1749/1751  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1750/1751  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (6.45 seconds), 5 items updated, 1751 evaluated
+Assets\Editor\BattleHUDLayoutPreview.cs(96,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\BattleHUDLayoutPreview.cs(96,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\BattleHUDLayoutPreview.cs(199,28): warning CS0618: 'Object.FindFirstObjectByType<T>(FindObjectsInactive)' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\BattleHUDLayoutPreview.cs(263,26): warning CS0618: 'Object.FindFirstObjectByType<T>(FindObjectsInactive)' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\BattleHUDLayoutPreview.cs(419,13): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+Assets\Editor\BattleHUDLayoutPreview.cs(502,13): warning CS0618: 'TMP_Text.enableWordWrapping' is obsolete: 'The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.'
+Assets\Editor\PlayModeHudValidator.cs(95,77): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\PlayModeHudValidator.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 267370956
+Total cache size after purge 267370956, took 00:00:00.6170602
+AssetDatabase: script compilation time: 8.366262s
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 5.71 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 4.97 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 5.77 ms, found 6 plugins.
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  7.304 seconds
+Domain Reload Profiling: 9692ms
+	BeginReloadAssembly (471ms)
+		DisableScriptedObjects (61ms)
+		CreateAndSetChildDomain (102ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (136ms)
+	LoadAllAssembliesAndSetupDomain (1729ms)
+		LoadAssemblies (765ms)
+		AnalyzeDomain (849ms)
+			TypeCache.Refresh (641ms)
+				TypeCache.ScanAssembly (600ms)
+			BuildScriptInfoCaches (189ms)
+			ResolveRequiredComponents (15ms)
+	FinalizeReload (7309ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (256ms)
+			ProcessInitializeOnLoadAttributes (5594ms)
+			ProcessInitializeOnLoadMethodAttributes (965ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (66ms)
+Starting new worker id: 0 with log in G:/UnityProjects/Match3RPG/Match3RPG/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 5.72 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=dadd71bf2ade5914a9b694439cb93d11): Total: 20.519 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=8580 ms
+		Asset DB Callback time: managed=864 ms, native=54 ms
+		Scripting: domain reloads=1, domain reload time=2487 ms, compile time=8370 ms, other=161 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 40.521ms
+	ApplyChangesToAssetFolders: 0.967ms
+	Scan: 247.286ms
+	Collect global state as custom dependencies: 35.958ms
+	OnSourceAssetsModified: 0.984ms
+	CategorizeScriptCompilationAssets: 109.039ms
+	ProcessAssetsWithTransientArtifactChanges: 211.461ms
+	CategorizeAssets: 154.606ms
+	CompileScripts: 8370.353ms
+	ImportOutOfDateAssets: 7523.719ms (7359.673ms without children)
+		UnloadImportedAssets: 1.088ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.050ms
+		ImportSchedulerStart: 160.859ms
+	PostProcessAllAssets: 869.273ms
+		VCAutoAddAssetPostprocess 2.850ms
+		XRBuildSystem.XRAssetImported 1.403ms
+		PostProcessCallbackCreateDeferredMaterials 0.077ms
+		AssemblyValidation.PostprocessAllAssets 0.053ms
+		MonoPostProcessAllAssets: 863.469ms
+			AssetPostprocessor.OnPostprocessAllAssets 340.752ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 47.570ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 40.432ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 15.764ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.215ms
+			SyncVS.PostprocessSyncProject 5.519ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 5.115ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 3.090ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.866ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.625ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.927ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.926ms
+			AssetChangedListener.OnPostprocessAllAssets 1.897ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.880ms
+			AssetChangeDetector.OnPostprocessAllAssets 1.588ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.540ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.217ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.012ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.881ms
+			AssetProcessor.OnPostprocessAllAssets 0.876ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.815ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.788ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.745ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.731ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.666ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.600ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.600ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.540ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.524ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.512ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.511ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.483ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.443ms
+			AssetEvents.OnPostprocessAllAssets 0.413ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.411ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.407ms
+			PostProcessor.OnPostprocessAllAssets 0.321ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.320ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.310ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.305ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.300ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.285ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.222ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.216ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.170ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.136ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.110ms
+	PostAssetChangesProfiler: 10.821ms
+	UnloadStreamsBegin: 6.268ms
+	PersistCurrentRevisions: 1.034ms
+	GenerateScriptTypeHashes: 7.760ms
+	GenerateScriptTypeSerializationHashes: 16.197ms
+	Untracked: 2929.308ms
+
+Application.AssetDatabase Initial Refresh End
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Scanning for USB devices : 1.462ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Match3RPG
+Unloading 85 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 11148 unused Assets / (9.5 MB). Loaded Objects now: 12214.
+Memory consumption went from 0.61 GB to 0.60 GB.
+Total: 44.621300 ms (FindLiveObjects: 2.046400 ms CreateObjectMapping: 7.045300 ms MarkObjects: 26.791400 ms  DeleteObjects: 8.734000 ms)
+
+[HeroSheet] State=Idle; Source=Assets/Art/Characters/Character01/Idle/Main-idle_side_right.png; Dimensions=2560x2560; Grid=5x5; Cell=512.00x512.00; ValidFrames=25; FirstFrameVisibleHeight=307px.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:232)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 232)
+
+[IdleFrames] Character=Hero2; GridCells=25; ValidFrames=25; ExcludedCells=0; Source=Assets/Art/Characters/Character01/Idle/Main-idle_side_right.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: c24da29f0d7c73a4690c747ebdef8ce8 - Path: Assets/Art/Characters/Character01/Idle/Main-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: c24da29f0d7c73a4690c747ebdef8ce8' -> (Import Result ID: 'd6ff9ac4d485940063511cd792fdbdbb') in 0.640 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2c101fee103e8fe4e9d53f96a60c8b8 DependenciesID=66019aea98eb6fe45604d806ecbe1855 StaticDependenciesID=ea8ad782b94c7cf979fbb9eb393b20b1 
+Refreshing native plugins compatible for Editor in 5.00 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=76c3837c708032145a045d96a9c34532): Total: 1.119 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=38 ms, native=1026 ms
+		Asset DB Callback time: managed=40 ms, native=13 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.409ms
+	Scan: 40.555ms
+	Collect global state as custom dependencies: 1.278ms
+	OnSourceAssetsModified: 2.650ms
+	CategorizeScriptCompilationAssets: 0.058ms
+	ProcessAssetsWithTransientArtifactChanges: 0.751ms
+	CategorizeAssets: 175.232ms
+	ImportOutOfDateAssets: 767.695ms (21.923ms without children)
+		ImportManagerImport: 643.317ms (1.991ms without children)
+			UpdateCategorizedAssets: 0.056ms
+		UnloadImportedAssets: 0.269ms
+		ReloadImportedAssets: 0.446ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.560ms
+		ImportSchedulerStart: 100.570ms
+	PostProcessAllAssets: 41.872ms
+		XRBuildSystem.XRAssetImported 8.009ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.051ms
+		MonoPostProcessAllAssets: 33.648ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 9.075ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 7.763ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.267ms
+			SyncVS.PostprocessSyncProject 2.904ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 2.408ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.843ms
+			AssetEvents.OnPostprocessAllAssets 0.294ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.281ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.244ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.207ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.194ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.169ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.140ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.125ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 0.120ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.106ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.103ms
+			AssetChangedListener.OnPostprocessAllAssets 0.098ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.098ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.088ms
+	PostAssetChangesProfiler: 10.064ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.939ms
+	UnloadStreamsBegin: 0.223ms
+	PersistCurrentRevisions: 0.568ms
+	Untracked: 71.986ms
+
+Importing 'GUID: c24da29f0d7c73a4690c747ebdef8ce8 - Path: Assets/Art/Characters/Character01/Idle/Main-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: c24da29f0d7c73a4690c747ebdef8ce8' -> (Import Result ID: '41512ee7e553c54ee2bfd2f933ae3b03') in 0.644 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e75feca20b11e78ff1beba835b809f3 DependenciesID=fb01f95484dbbe562c7e81da08a28dad StaticDependenciesID=5e05c47758be3658136b849e7380a4b3 
+Refreshing native plugins compatible for Editor in 4.92 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=e9d16599754363a4b8850707604b620f): Total: 0.897 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=880 ms
+		Asset DB Callback time: managed=5 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.304ms
+	Scan: 23.889ms
+	Collect global state as custom dependencies: 0.825ms
+	OnSourceAssetsModified: 0.058ms
+	ProcessAssetsWithTransientArtifactChanges: 0.426ms
+	CategorizeAssets: 48.498ms
+	ImportOutOfDateAssets: 796.870ms (19.992ms without children)
+		ImportManagerImport: 646.011ms (0.970ms without children)
+			UpdateCategorizedAssets: 0.062ms
+		ReloadNativeAssets: 0.068ms
+		UnloadImportedAssets: 0.318ms
+		ReloadImportedAssets: 0.504ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.872ms
+		ImportSchedulerStart: 128.595ms
+	PostProcessAllAssets: 5.980ms
+		XRBuildSystem.XRAssetImported 0.816ms
+		MonoPostProcessAllAssets: 5.004ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.465ms
+			SyncVS.PostprocessSyncProject 0.740ms
+			AssetChangedListener.OnPostprocessAllAssets 0.287ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.247ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.145ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.101ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.093ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.062ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 5.772ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.496ms
+	PersistCurrentRevisions: 0.549ms
+	Untracked: 13.232ms
+
+[HeroSheet] State=Attack; Source=Assets/Art/Characters/Character01/Attack/Main-atk_side_right.png; Dimensions=2560x2560; Grid=5x5; Cell=512.00x512.00; ValidFrames=25; FirstFrameVisibleHeight=307px.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:232)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 232)
+
+Importing 'GUID: a6e5d8eeeeff7aa43abfeed901216d8b - Path: Assets/Art/Characters/Character01/Attack/Main-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: a6e5d8eeeeff7aa43abfeed901216d8b' -> (Import Result ID: '4d8620fa9156b724050ffc277f61e6ad') in 0.697 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3408f7dfc9a9006509b3d823b76494c0 DependenciesID=9a91e5252001aad3218906e8ab065c01 StaticDependenciesID=e734b9661ec4ebf26cede2b8488e9c8c 
+Refreshing native plugins compatible for Editor in 4.87 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=134fe4202b3da3a4891116ec4d7b7159): Total: 0.959 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=942 ms
+		Asset DB Callback time: managed=5 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.303ms
+	Scan: 30.467ms
+	Collect global state as custom dependencies: 1.199ms
+	OnSourceAssetsModified: 0.634ms
+	CategorizeScriptCompilationAssets: 0.087ms
+	ProcessAssetsWithTransientArtifactChanges: 0.813ms
+	CategorizeAssets: 54.676ms
+	ImportOutOfDateAssets: 842.572ms (40.853ms without children)
+		ImportManagerImport: 698.521ms (0.874ms without children)
+		ReloadNativeAssets: 0.052ms
+		UnloadImportedAssets: 0.426ms
+		ReloadImportedAssets: 0.419ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.866ms
+		ImportSchedulerStart: 100.840ms
+	PostProcessAllAssets: 5.162ms
+		XRBuildSystem.XRAssetImported 0.793ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.096ms
+		MonoPostProcessAllAssets: 4.154ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.803ms
+			SyncVS.PostprocessSyncProject 0.779ms
+			AssetChangedListener.OnPostprocessAllAssets 0.330ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.133ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.096ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.072ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.072ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.070ms
+	PostAssetChangesProfiler: 5.527ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.756ms
+	UnloadStreamsBegin: 0.130ms
+	PersistCurrentRevisions: 0.532ms
+	Untracked: 16.265ms
+
+Importing 'GUID: a6e5d8eeeeff7aa43abfeed901216d8b - Path: Assets/Art/Characters/Character01/Attack/Main-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: a6e5d8eeeeff7aa43abfeed901216d8b' -> (Import Result ID: '96586607d784580d67e092680274ed5d') in 0.645 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eda51f8bcced2aae122368dd545efb6f DependenciesID=5024f1dd44bd3e8aed06323d71a62640 StaticDependenciesID=201a63cba5fb98223be62bdbd6f08b83 
+Refreshing native plugins compatible for Editor in 5.50 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=590574c8a87e857489c368b386042cf6): Total: 0.870 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=854 ms
+		Asset DB Callback time: managed=4 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.273ms
+	Scan: 25.370ms
+	Collect global state as custom dependencies: 0.672ms
+	OnSourceAssetsModified: 0.054ms
+	ProcessAssetsWithTransientArtifactChanges: 0.403ms
+	CategorizeAssets: 45.935ms
+	ImportOutOfDateAssets: 772.436ms (18.807ms without children)
+		ImportManagerImport: 647.030ms (0.868ms without children)
+		UnloadImportedAssets: 0.341ms
+		ReloadImportedAssets: 0.532ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.018ms
+		ImportSchedulerStart: 104.186ms
+	PostProcessAllAssets: 4.709ms
+		XRBuildSystem.XRAssetImported 0.918ms
+		MonoPostProcessAllAssets: 3.631ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.952ms
+			SyncVS.PostprocessSyncProject 0.556ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.108ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.093ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.069ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.068ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.055ms
+	PostAssetChangesProfiler: 6.274ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.630ms
+	PersistCurrentRevisions: 0.696ms
+	Untracked: 11.995ms
+
+Hero2 SpecAttack has no source spritesheet in Assets/Art/Characters/Character01/SpecAttack; optional state skipped.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:189)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 189)
+
+[HeroSheet] State=Skill; Source=Assets/Art/Characters/Character01/Skill/Main-cast_side_right.png; Dimensions=2560x2560; Grid=5x5; Cell=512.00x512.00; ValidFrames=25; FirstFrameVisibleHeight=307px.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:232)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 232)
+
+Importing 'GUID: 44fc7ec236fa7034db22aa955f54d579 - Path: Assets/Art/Characters/Character01/Skill/Main-cast_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 44fc7ec236fa7034db22aa955f54d579' -> (Import Result ID: 'ed9dc2c4d328245ff5bfeb109b47b776') in 0.561 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e842459d58eb37c0917a354860b7a137 DependenciesID=45be93d279ca98e94086e116a80515a8 StaticDependenciesID=9d3432e613ef3ca255cbc1ab104ab230 
+Refreshing native plugins compatible for Editor in 4.73 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=a8190e5be706fa146a06740f65360e7e): Total: 0.779 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=764 ms
+		Asset DB Callback time: managed=4 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.301ms
+	Scan: 25.505ms
+	Collect global state as custom dependencies: 0.822ms
+	OnSourceAssetsModified: 0.054ms
+	ProcessAssetsWithTransientArtifactChanges: 0.366ms
+	CategorizeAssets: 46.324ms
+	ImportOutOfDateAssets: 681.783ms (18.404ms without children)
+		ImportManagerImport: 563.126ms (0.781ms without children)
+		UnloadImportedAssets: 0.320ms
+		ReloadImportedAssets: 0.406ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.588ms
+		ImportSchedulerStart: 98.298ms
+	PostProcessAllAssets: 5.096ms
+		XRBuildSystem.XRAssetImported 0.758ms
+		MonoPostProcessAllAssets: 4.179ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.558ms
+			SyncVS.PostprocessSyncProject 0.511ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.119ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.095ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.060ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 5.373ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.556ms
+	UnloadStreamsBegin: 0.075ms
+	PersistCurrentRevisions: 0.470ms
+	Untracked: 12.450ms
+
+Importing 'GUID: 44fc7ec236fa7034db22aa955f54d579 - Path: Assets/Art/Characters/Character01/Skill/Main-cast_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 44fc7ec236fa7034db22aa955f54d579' -> (Import Result ID: '0a972f98c0b1329296337d1d3f1f056b') in 0.645 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae3ffc4c76904eb74413158b4e5c16a6 DependenciesID=48c7bdfe23fe598cead87d1f168de065 StaticDependenciesID=939adf7e89bae6d09a8f298e84c09203 
+Refreshing native plugins compatible for Editor in 5.33 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=c19ce47e4a716e54da6cdf1bdeea5f7d): Total: 0.858 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=843 ms
+		Asset DB Callback time: managed=4 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.266ms
+	Scan: 23.601ms
+	Collect global state as custom dependencies: 0.827ms
+	OnSourceAssetsModified: 0.058ms
+	ProcessAssetsWithTransientArtifactChanges: 0.454ms
+	CategorizeAssets: 45.432ms
+	ImportOutOfDateAssets: 763.895ms (19.155ms without children)
+		ImportManagerImport: 647.265ms (0.831ms without children)
+		UnloadImportedAssets: 0.369ms
+		ReloadImportedAssets: 0.537ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.595ms
+		ImportSchedulerStart: 95.464ms
+	PostProcessAllAssets: 4.393ms
+		XRBuildSystem.XRAssetImported 0.816ms
+		MonoPostProcessAllAssets: 3.432ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.854ms
+			SyncVS.PostprocessSyncProject 0.474ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.117ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.084ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.059ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.056ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 6.174ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.546ms
+	PersistCurrentRevisions: 0.477ms
+	Untracked: 12.190ms
+
+Hero2 Hit has no source spritesheet in Assets/Art/Characters/Character01/Hit; optional state skipped.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:189)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 189)
+
+Hero2 Dodge has no source spritesheet in Assets/Art/Characters/Character01/Dodge; optional state skipped.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:189)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 189)
+
+Hero2 Rising has no source spritesheet in Assets/Art/Characters/Character01/Rising; optional state skipped.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:189)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 189)
+
+[HeroSheet] State=Death; Source=Assets/Art/Characters/Character01/Death/Main-die_side_right.png; Dimensions=2560x2560; Grid=5x5; Cell=512.00x512.00; ValidFrames=25; FirstFrameVisibleHeight=305px.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder/<DiscoverHero2Sheets>d__10:MoveNext () (at Assets/Editor/CharacterContentBuilder.cs:232)
+System.Linq.Enumerable/ConcatIterator`1<Match3RPG.Editor.CharacterContentBuilder/SheetDefinition>:MoveNext ()
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:99)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 232)
+
+Importing 'GUID: 0154654a7c4ab1240b66e09fb29ab166 - Path: Assets/Art/Characters/Character01/Death/Main-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 0154654a7c4ab1240b66e09fb29ab166' -> (Import Result ID: 'eaa1e44427d3a23481bfc2990408bca9') in 0.541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9e394fd455e4f4c1f0917018800a5aae DependenciesID=fc8a85547298383ec031327e87663132 StaticDependenciesID=acd486993ae5cfae8f2c7d95635ad4f4 
+Refreshing native plugins compatible for Editor in 4.37 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=bab1620377d22ad499d55aa1ef2c66b1): Total: 0.755 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=741 ms
+		Asset DB Callback time: managed=3 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.276ms
+	Scan: 24.232ms
+	Collect global state as custom dependencies: 0.706ms
+	OnSourceAssetsModified: 0.054ms
+	ProcessAssetsWithTransientArtifactChanges: 0.359ms
+	CategorizeAssets: 46.008ms
+	ImportOutOfDateAssets: 660.673ms (19.252ms without children)
+		ImportManagerImport: 543.197ms (0.795ms without children)
+		UnloadImportedAssets: 0.289ms
+		ReloadImportedAssets: 0.379ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.583ms
+		ImportSchedulerStart: 96.306ms
+	PostProcessAllAssets: 4.357ms
+		XRBuildSystem.XRAssetImported 0.752ms
+		MonoPostProcessAllAssets: 3.445ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.799ms
+			SyncVS.PostprocessSyncProject 0.502ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.117ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.083ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.059ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.058ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 4.989ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.659ms
+	UnloadStreamsBegin: 0.065ms
+	PersistCurrentRevisions: 0.475ms
+	Untracked: 12.442ms
+
+Importing 'GUID: 0154654a7c4ab1240b66e09fb29ab166 - Path: Assets/Art/Characters/Character01/Death/Main-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 0154654a7c4ab1240b66e09fb29ab166' -> (Import Result ID: '23e0994f26c59622dc370cb2dc66170f') in 0.616 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7b9841739e048f9581abd34daf9d431 DependenciesID=9dde85c6a8b3b3e7fdfa8897a05610be StaticDependenciesID=51baee081954da88ff3f99a058ba664f 
+Refreshing native plugins compatible for Editor in 4.33 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=8189dc362c413504297db93f7feeba0f): Total: 0.853 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=839 ms
+		Asset DB Callback time: managed=3 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.239ms
+	Scan: 24.216ms
+	Collect global state as custom dependencies: 0.805ms
+	OnSourceAssetsModified: 0.056ms
+	ProcessAssetsWithTransientArtifactChanges: 0.457ms
+	CategorizeAssets: 51.399ms
+	ImportOutOfDateAssets: 752.856ms (18.032ms without children)
+		ImportManagerImport: 617.667ms (1.052ms without children)
+		UnloadImportedAssets: 0.317ms
+		ReloadImportedAssets: 0.483ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.812ms
+		ImportSchedulerStart: 114.980ms
+	PostProcessAllAssets: 4.467ms
+		XRBuildSystem.XRAssetImported 0.882ms
+		MonoPostProcessAllAssets: 3.424ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.822ms
+			SyncVS.PostprocessSyncProject 0.490ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.125ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.088ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.062ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.058ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 4.955ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.556ms
+	PersistCurrentRevisions: 0.554ms
+	Untracked: 12.816ms
+
+[IdleFrames] Character=Boss01; GridCells=20; ValidFrames=17; ExcludedCells=3; Source=Assets/Art/Bosses/Region01/boss01/Idle/boss1-idle-trimmed.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Importing 'GUID: 7d3628863cd020f48855d5bf2710969e - Path: Assets/Art/Bosses/Region01/boss01/Idle/boss1-idle-trimmed.png' with importer (TextureImporter)
+Imported 'GUID: 7d3628863cd020f48855d5bf2710969e' -> (Import Result ID: 'e0e0b2b6481fd6d550da9f66091ef489') in 0.112 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f8d83878d28f6c53ee3fa9705247bf31 DependenciesID=5d8c0c26159f38195933a3c08ce5eea3 StaticDependenciesID=7c48a4fb54f6b0a475ab485e9082e4c8 
+Refreshing native plugins compatible for Editor in 4.68 ms, found 6 plugins.
+Asset Pipeline Refresh (id=72b4991bd8fc6ef4b885dc8c1ed8563c): Total: 0.272 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 7d3628863cd020f48855d5bf2710969e - Path: Assets/Art/Bosses/Region01/boss01/Idle/boss1-idle-trimmed.png' with importer (TextureImporter)
+Imported 'GUID: 7d3628863cd020f48855d5bf2710969e' -> (Import Result ID: 'e0e0b2b6481fd6d550da9f66091ef489') in 0.100 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f8d83878d28f6c53ee3fa9705247bf31 DependenciesID=5d8c0c26159f38195933a3c08ce5eea3 StaticDependenciesID=7c48a4fb54f6b0a475ab485e9082e4c8 
+Refreshing native plugins compatible for Editor in 5.11 ms, found 6 plugins.
+Asset Pipeline Refresh (id=11464c02d95ea7b418375ffa4bce4151): Total: 0.263 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e647ddadeeab7204e83272a43264a904 - Path: Assets/Art/Bosses/Region01/boss01/Attack/Armored dragon's violet fireball attack-1.png' with importer (TextureImporter)
+Imported 'GUID: e647ddadeeab7204e83272a43264a904' -> (Import Result ID: '0a43595ee316f462d85c6459715387ad') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48e8dd9781b4e0fd9af7972ab6a05f23 DependenciesID=2ed1fec4d93d9a0215a58b8810599e6a StaticDependenciesID=2eb324d9ca59536e8baa0169e9056094 
+Refreshing native plugins compatible for Editor in 4.27 ms, found 6 plugins.
+Asset Pipeline Refresh (id=683e5f8e7e3a03e4cb3d55fd0e22b06a): Total: 0.219 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e647ddadeeab7204e83272a43264a904 - Path: Assets/Art/Bosses/Region01/boss01/Attack/Armored dragon's violet fireball attack-1.png' with importer (TextureImporter)
+Imported 'GUID: e647ddadeeab7204e83272a43264a904' -> (Import Result ID: '0a43595ee316f462d85c6459715387ad') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48e8dd9781b4e0fd9af7972ab6a05f23 DependenciesID=2ed1fec4d93d9a0215a58b8810599e6a StaticDependenciesID=2eb324d9ca59536e8baa0169e9056094 
+Curl error 35: Cert verify failed. Certificate could not be verified (either omitted or unsupported). UnityTls error code: 7
+Refreshing native plugins compatible for Editor in 5.68 ms, found 6 plugins.
+Asset Pipeline Refresh (id=bafe34e97dde071489618e59307647d3): Total: 0.194 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 971dc7424e2819f4d83fea698b76ae9b - Path: Assets/Art/Bosses/Region01/boss01/SpecAttack/Armored Dragon’s Violet Orb Attack.png' with importer (TextureImporter)
+Imported 'GUID: 971dc7424e2819f4d83fea698b76ae9b' -> (Import Result ID: 'b682ec1887b63f6451b8e79166e5ef18') in 0.227 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebc124b7da2398adc8d11e60e2d5ccfc DependenciesID=58ff843c5fa8acdc9604289755810eb0 StaticDependenciesID=242056962d29f59dd9c24c3400ed9c50 
+Refreshing native plugins compatible for Editor in 6.04 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=61929ec5a2585fc41992637cc15457e1): Total: 0.383 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=368 ms
+		Asset DB Callback time: managed=3 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.158ms
+	Scan: 13.218ms
+	Collect global state as custom dependencies: 0.416ms
+	ProcessAssetsWithTransientArtifactChanges: 0.351ms
+	CategorizeAssets: 8.072ms
+	ImportOutOfDateAssets: 340.779ms (21.205ms without children)
+		ImportManagerImport: 228.517ms (0.836ms without children)
+		ReloadNativeAssets: 0.085ms
+		UnloadImportedAssets: 0.434ms
+		ReloadImportedAssets: 0.416ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.069ms
+		ImportSchedulerStart: 88.457ms
+	PostProcessAllAssets: 4.896ms
+		XRBuildSystem.XRAssetImported 0.790ms
+		MonoPostProcessAllAssets: 3.959ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.539ms
+			SyncVS.PostprocessSyncProject 0.551ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.154ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.085ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.079ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.071ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.062ms
+	PostAssetChangesProfiler: 6.303ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.708ms
+	UnloadStreamsBegin: 0.071ms
+	PersistCurrentRevisions: 0.422ms
+	Untracked: 8.045ms
+
+Importing 'GUID: 971dc7424e2819f4d83fea698b76ae9b - Path: Assets/Art/Bosses/Region01/boss01/SpecAttack/Armored Dragon’s Violet Orb Attack.png' with importer (TextureImporter)
+Imported 'GUID: 971dc7424e2819f4d83fea698b76ae9b' -> (Import Result ID: 'b682ec1887b63f6451b8e79166e5ef18') in 0.185 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebc124b7da2398adc8d11e60e2d5ccfc DependenciesID=58ff843c5fa8acdc9604289755810eb0 StaticDependenciesID=242056962d29f59dd9c24c3400ed9c50 
+Refreshing native plugins compatible for Editor in 5.65 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=e3f98d4e7535bf841b601cf705c12549): Total: 0.362 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=348 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.214ms
+	Scan: 14.234ms
+	Collect global state as custom dependencies: 0.473ms
+	ProcessAssetsWithTransientArtifactChanges: 0.219ms
+	CategorizeAssets: 7.221ms
+	ImportOutOfDateAssets: 320.594ms (30.972ms without children)
+		ImportManagerImport: 186.906ms (0.780ms without children)
+		ReloadNativeAssets: 0.080ms
+		UnloadImportedAssets: 0.616ms
+		ReloadImportedAssets: 0.407ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.183ms
+		ImportSchedulerStart: 99.823ms
+	PostProcessAllAssets: 4.466ms
+		XRBuildSystem.XRAssetImported 0.935ms
+		MonoPostProcessAllAssets: 3.384ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.531ms
+			SyncVS.PostprocessSyncProject 0.604ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.154ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.105ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.094ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.070ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 5.904ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.611ms
+	PersistCurrentRevisions: 0.487ms
+	Untracked: 7.997ms
+
+Importing 'GUID: 93b8b31ae40208542bd75520eee372ba - Path: Assets/Art/Bosses/Region01/boss01/Death/Armored violet dragon defeat animation-3.png' with importer (TextureImporter)
+Imported 'GUID: 93b8b31ae40208542bd75520eee372ba' -> (Import Result ID: '94117da93e2db77eb4ddc6000f2954cd') in 0.176 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32e451a0a577ca6a743a48ddbe3505db DependenciesID=b17575f1189f8af427d78cebd3485761 StaticDependenciesID=fe7a31a5abb87a61852dcbfa1f73b166 
+Refreshing native plugins compatible for Editor in 5.14 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=1b847c8a7a2a4544ab07429af02021a2): Total: 0.347 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=333 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.164ms
+	Scan: 9.637ms
+	Collect global state as custom dependencies: 0.314ms
+	ProcessAssetsWithTransientArtifactChanges: 0.182ms
+	CategorizeAssets: 4.549ms
+	ImportOutOfDateAssets: 314.254ms (20.702ms without children)
+		ImportManagerImport: 177.826ms (0.788ms without children)
+		UnloadImportedAssets: 0.289ms
+		ReloadImportedAssets: 0.379ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.517ms
+		ImportSchedulerStart: 113.863ms
+	PostProcessAllAssets: 4.486ms
+		XRBuildSystem.XRAssetImported 0.927ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.056ms
+		MonoPostProcessAllAssets: 3.371ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.723ms
+			SyncVS.PostprocessSyncProject 0.518ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.138ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.090ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.070ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.057ms
+	PostAssetChangesProfiler: 5.404ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.492ms
+	UnloadStreamsBegin: 0.092ms
+	PersistCurrentRevisions: 0.427ms
+	Untracked: 6.513ms
+
+Importing 'GUID: 93b8b31ae40208542bd75520eee372ba - Path: Assets/Art/Bosses/Region01/boss01/Death/Armored violet dragon defeat animation-3.png' with importer (TextureImporter)
+Imported 'GUID: 93b8b31ae40208542bd75520eee372ba' -> (Import Result ID: '94117da93e2db77eb4ddc6000f2954cd') in 0.164 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32e451a0a577ca6a743a48ddbe3505db DependenciesID=b17575f1189f8af427d78cebd3485761 StaticDependenciesID=fe7a31a5abb87a61852dcbfa1f73b166 
+Refreshing native plugins compatible for Editor in 5.16 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=30d5291f2fd7a0b40b65c2e68d32e63a): Total: 0.316 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=302 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.181ms
+	Scan: 10.483ms
+	Collect global state as custom dependencies: 0.352ms
+	ProcessAssetsWithTransientArtifactChanges: 0.183ms
+	CategorizeAssets: 5.383ms
+	ImportOutOfDateAssets: 280.781ms (22.194ms without children)
+		ImportManagerImport: 165.394ms (0.770ms without children)
+		ReloadNativeAssets: 0.057ms
+		UnloadImportedAssets: 0.438ms
+		ReloadImportedAssets: 0.395ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.702ms
+		ImportSchedulerStart: 90.984ms
+	PostProcessAllAssets: 4.791ms
+		XRBuildSystem.XRAssetImported 0.889ms
+		MonoPostProcessAllAssets: 3.749ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.901ms
+			SyncVS.PostprocessSyncProject 0.566ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.149ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.096ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.096ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.073ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 5.406ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.511ms
+	PersistCurrentRevisions: 0.521ms
+	Untracked: 7.206ms
+
+[IdleFrames] Character=Boss02; GridCells=15; ValidFrames=15; ExcludedCells=0; Source=Assets/Art/Bosses/Region01/boss02/Idle/Feathered dragon boss idle sprite sheet-1.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Importing 'GUID: e8e56828c5f5e3a4cae3c19e301bfb0d - Path: Assets/Art/Bosses/Region01/boss02/Idle/Feathered dragon boss idle sprite sheet-1.png' with importer (TextureImporter)
+Imported 'GUID: e8e56828c5f5e3a4cae3c19e301bfb0d' -> (Import Result ID: '0732c3a23775a7b98ed5b50cc5e52912') in 0.261 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fd048020198cf0118b80ba9f64300e7 DependenciesID=bf1128e39d08bd36164515def6bb9f26 StaticDependenciesID=0cd0caa6a8ced425577ecb69a399b3a2 
+Refreshing native plugins compatible for Editor in 8.66 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=aca63b624a8a23f4bb712bf8f80fa39d): Total: 0.426 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=407 ms
+		Asset DB Callback time: managed=5 ms, native=10 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.178ms
+	Scan: 9.496ms
+	Collect global state as custom dependencies: 0.388ms
+	ProcessAssetsWithTransientArtifactChanges: 0.183ms
+	CategorizeAssets: 5.381ms
+	ImportOutOfDateAssets: 385.960ms (17.414ms without children)
+		ImportManagerImport: 262.816ms (0.818ms without children)
+		UnloadImportedAssets: 0.317ms
+		ReloadImportedAssets: 0.419ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.576ms
+		ImportSchedulerStart: 103.784ms
+	PostProcessAllAssets: 6.734ms
+		XRBuildSystem.XRAssetImported 1.121ms
+		MonoPostProcessAllAssets: 5.420ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.836ms
+			SyncVS.PostprocessSyncProject 1.136ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.186ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.106ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.078ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.076ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.070ms
+	PostAssetChangesProfiler: 9.026ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.462ms
+	UnloadStreamsBegin: 0.088ms
+	PersistCurrentRevisions: 0.594ms
+	Untracked: 7.330ms
+
+Importing 'GUID: e8e56828c5f5e3a4cae3c19e301bfb0d - Path: Assets/Art/Bosses/Region01/boss02/Idle/Feathered dragon boss idle sprite sheet-1.png' with importer (TextureImporter)
+Imported 'GUID: e8e56828c5f5e3a4cae3c19e301bfb0d' -> (Import Result ID: '0732c3a23775a7b98ed5b50cc5e52912') in 0.240 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fd048020198cf0118b80ba9f64300e7 DependenciesID=bf1128e39d08bd36164515def6bb9f26 StaticDependenciesID=0cd0caa6a8ced425577ecb69a399b3a2 
+Refreshing native plugins compatible for Editor in 4.68 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=8355216fd2aa3c24ca06086feec1177b): Total: 0.391 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=379 ms
+		Asset DB Callback time: managed=3 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.160ms
+	Scan: 9.880ms
+	Collect global state as custom dependencies: 0.342ms
+	ProcessAssetsWithTransientArtifactChanges: 0.243ms
+	CategorizeAssets: 4.634ms
+	ImportOutOfDateAssets: 359.648ms (20.834ms without children)
+		ImportManagerImport: 241.818ms (0.735ms without children)
+		UnloadImportedAssets: 0.375ms
+		ReloadImportedAssets: 0.374ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.579ms
+		ImportSchedulerStart: 94.985ms
+	PostProcessAllAssets: 4.182ms
+		XRBuildSystem.XRAssetImported 0.874ms
+		MonoPostProcessAllAssets: 3.165ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.258ms
+			SyncVS.PostprocessSyncProject 0.769ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.140ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.099ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.071ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.067ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 4.909ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.647ms
+	PersistCurrentRevisions: 0.429ms
+	Untracked: 6.185ms
+
+Importing 'GUID: bc10f4ac4bf9aaf4493a8c58d5e95bb9 - Path: Assets/Art/Bosses/Region01/boss02/Attack/Purple Dragon Attack Sprite Sheet-2.png' with importer (TextureImporter)
+Imported 'GUID: bc10f4ac4bf9aaf4493a8c58d5e95bb9' -> (Import Result ID: '5d69df57084732cf2f695ed5daff043d') in 0.228 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20b1305a1004bf573eef2cfc2570d655 DependenciesID=22df06a3379a81de0f8af44eb0524136 StaticDependenciesID=aa360990381f7005ae0fb83af3e36634 
+Refreshing native plugins compatible for Editor in 5.15 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=c8ef5b76b8a2eff4c8571b41d3c9ee6e): Total: 0.410 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=397 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.306ms
+	Scan: 20.808ms
+	Collect global state as custom dependencies: 0.662ms
+	ProcessAssetsWithTransientArtifactChanges: 0.313ms
+	CategorizeAssets: 8.007ms
+	ImportOutOfDateAssets: 357.681ms (33.655ms without children)
+		ImportManagerImport: 229.269ms (0.773ms without children)
+		ReloadNativeAssets: 0.099ms
+		UnloadImportedAssets: 0.441ms
+		ReloadImportedAssets: 0.361ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.246ms
+		ImportSchedulerStart: 91.954ms
+	PostProcessAllAssets: 4.304ms
+		XRBuildSystem.XRAssetImported 0.947ms
+		MonoPostProcessAllAssets: 3.196ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.501ms
+			SyncVS.PostprocessSyncProject 0.513ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.149ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.089ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.067ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 5.381ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.006ms
+	UnloadStreamsBegin: 0.134ms
+	PersistCurrentRevisions: 0.448ms
+	Untracked: 11.062ms
+
+Importing 'GUID: bc10f4ac4bf9aaf4493a8c58d5e95bb9 - Path: Assets/Art/Bosses/Region01/boss02/Attack/Purple Dragon Attack Sprite Sheet-2.png' with importer (TextureImporter)
+Imported 'GUID: bc10f4ac4bf9aaf4493a8c58d5e95bb9' -> (Import Result ID: '5d69df57084732cf2f695ed5daff043d') in 0.250 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20b1305a1004bf573eef2cfc2570d655 DependenciesID=22df06a3379a81de0f8af44eb0524136 StaticDependenciesID=aa360990381f7005ae0fb83af3e36634 
+Refreshing native plugins compatible for Editor in 4.60 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=f29a0c800d916f84cbef1915eb594299): Total: 0.405 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=393 ms
+		Asset DB Callback time: managed=2 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.199ms
+	Scan: 10.424ms
+	Collect global state as custom dependencies: 0.377ms
+	ProcessAssetsWithTransientArtifactChanges: 0.193ms
+	CategorizeAssets: 6.136ms
+	ImportOutOfDateAssets: 371.374ms (22.481ms without children)
+		ImportManagerImport: 252.057ms (0.759ms without children)
+		ReloadNativeAssets: 0.054ms
+		UnloadImportedAssets: 0.432ms
+		ReloadImportedAssets: 0.399ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.817ms
+		ImportSchedulerStart: 94.519ms
+	PostProcessAllAssets: 3.861ms
+		XRBuildSystem.XRAssetImported 0.806ms
+		MonoPostProcessAllAssets: 2.933ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.311ms
+			SyncVS.PostprocessSyncProject 0.557ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.135ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.089ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.075ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.055ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 4.817ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.642ms
+	PersistCurrentRevisions: 0.401ms
+	Untracked: 6.723ms
+
+Importing 'GUID: e875883f7c5026043bc799b6cfcb020b - Path: Assets/Art/Bosses/Region01/boss02/SpecAttack/Violet Dragon Ultimate Attack Animation-3.png' with importer (TextureImporter)
+Imported 'GUID: e875883f7c5026043bc799b6cfcb020b' -> (Import Result ID: '8b34c204620b5a90f7bf6e05216dd902') in 0.251 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c70743f63fc634d145cdb0bd4673c90 DependenciesID=ed3e28ecac3a78877e813d20b7d3feb9 StaticDependenciesID=527518ea29c52009516123dc3f631c50 
+Refreshing native plugins compatible for Editor in 5.23 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=f06e87a0ab8f6924cb8c3bb7bb7f68c3): Total: 0.417 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=404 ms
+		Asset DB Callback time: managed=2 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.220ms
+	Scan: 11.251ms
+	Collect global state as custom dependencies: 0.408ms
+	ProcessAssetsWithTransientArtifactChanges: 0.226ms
+	CategorizeAssets: 6.057ms
+	ImportOutOfDateAssets: 379.848ms (25.578ms without children)
+		ImportManagerImport: 252.123ms (0.747ms without children)
+		ReloadNativeAssets: 0.056ms
+		UnloadImportedAssets: 0.417ms
+		ReloadImportedAssets: 0.369ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.841ms
+		ImportSchedulerStart: 99.818ms
+	PostProcessAllAssets: 3.970ms
+		XRBuildSystem.XRAssetImported 0.827ms
+		MonoPostProcessAllAssets: 2.997ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.288ms
+			SyncVS.PostprocessSyncProject 0.572ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.139ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.106ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.068ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.066ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+	PostAssetChangesProfiler: 5.480ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.613ms
+	UnloadStreamsBegin: 0.085ms
+	PersistCurrentRevisions: 0.431ms
+	Untracked: 8.308ms
+
+Importing 'GUID: e875883f7c5026043bc799b6cfcb020b - Path: Assets/Art/Bosses/Region01/boss02/SpecAttack/Violet Dragon Ultimate Attack Animation-3.png' with importer (TextureImporter)
+Imported 'GUID: e875883f7c5026043bc799b6cfcb020b' -> (Import Result ID: '8b34c204620b5a90f7bf6e05216dd902') in 0.242 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c70743f63fc634d145cdb0bd4673c90 DependenciesID=ed3e28ecac3a78877e813d20b7d3feb9 StaticDependenciesID=527518ea29c52009516123dc3f631c50 
+Refreshing native plugins compatible for Editor in 4.67 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=17ba9c6d9ca1f0f42a5ae01d8a0ca3e3): Total: 0.419 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=408 ms
+		Asset DB Callback time: managed=2 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.179ms
+	Scan: 10.739ms
+	Collect global state as custom dependencies: 0.365ms
+	ProcessAssetsWithTransientArtifactChanges: 0.237ms
+	CategorizeAssets: 6.075ms
+	ImportOutOfDateAssets: 385.226ms (28.431ms without children)
+		ImportManagerImport: 243.971ms (0.817ms without children)
+		ReloadNativeAssets: 0.060ms
+		UnloadImportedAssets: 0.406ms
+		ReloadImportedAssets: 0.371ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.958ms
+		ImportSchedulerStart: 110.388ms
+	PostProcessAllAssets: 3.621ms
+		XRBuildSystem.XRAssetImported 0.741ms
+		MonoPostProcessAllAssets: 2.758ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.151ms
+			SyncVS.PostprocessSyncProject 0.561ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.127ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.090ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.070ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 4.890ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.524ms
+	PersistCurrentRevisions: 0.427ms
+	Untracked: 6.951ms
+
+Importing 'GUID: 8d60d4fbc7d2ffe40835b041755d30ba - Path: Assets/Art/Bosses/Region01/boss02/Death/Feathered Dragon Collapse Animation Sheet-4.png' with importer (TextureImporter)
+Imported 'GUID: 8d60d4fbc7d2ffe40835b041755d30ba' -> (Import Result ID: '31c178b9a625cd11fa39220d96b04217') in 0.240 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=100098fc114da6d5ca51f9d0fb8ac3c0 DependenciesID=7b6924c0f8799cc10cc86f5952bfeafd StaticDependenciesID=2402eccc02fbcd6ec61079b4a2767214 
+Refreshing native plugins compatible for Editor in 5.46 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=660121ceb9c83de48bff5f6282ea045c): Total: 0.423 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=408 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.308ms
+	Scan: 20.573ms
+	Collect global state as custom dependencies: 0.682ms
+	ProcessAssetsWithTransientArtifactChanges: 0.221ms
+	CategorizeAssets: 5.872ms
+	ImportOutOfDateAssets: 373.372ms (31.358ms without children)
+		ImportManagerImport: 242.234ms (0.781ms without children)
+		ReloadNativeAssets: 0.052ms
+		UnloadImportedAssets: 0.501ms
+		ReloadImportedAssets: 0.486ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.830ms
+		ImportSchedulerStart: 97.384ms
+	PostProcessAllAssets: 4.917ms
+		XRBuildSystem.XRAssetImported 0.846ms
+		MonoPostProcessAllAssets: 3.924ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.244ms
+			SyncVS.PostprocessSyncProject 0.557ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.142ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.085ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.072ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.061ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 5.717ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.243ms
+	UnloadStreamsBegin: 0.192ms
+	PersistCurrentRevisions: 0.429ms
+	Untracked: 9.753ms
+
+Importing 'GUID: 8d60d4fbc7d2ffe40835b041755d30ba - Path: Assets/Art/Bosses/Region01/boss02/Death/Feathered Dragon Collapse Animation Sheet-4.png' with importer (TextureImporter)
+Imported 'GUID: 8d60d4fbc7d2ffe40835b041755d30ba' -> (Import Result ID: '31c178b9a625cd11fa39220d96b04217') in 0.210 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=100098fc114da6d5ca51f9d0fb8ac3c0 DependenciesID=7b6924c0f8799cc10cc86f5952bfeafd StaticDependenciesID=2402eccc02fbcd6ec61079b4a2767214 
+Refreshing native plugins compatible for Editor in 6.10 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=76612a27192c4df42a8ad16b324d26fe): Total: 0.379 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=362 ms
+		Asset DB Callback time: managed=4 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.182ms
+	Scan: 11.614ms
+	Collect global state as custom dependencies: 0.385ms
+	ProcessAssetsWithTransientArtifactChanges: 0.201ms
+	CategorizeAssets: 7.434ms
+	ImportOutOfDateAssets: 338.383ms (29.589ms without children)
+		ImportManagerImport: 211.655ms (0.833ms without children)
+		ReloadNativeAssets: 0.078ms
+		UnloadImportedAssets: 0.659ms
+		ReloadImportedAssets: 0.499ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.256ms
+		ImportSchedulerStart: 94.130ms
+	PostProcessAllAssets: 5.380ms
+		XRBuildSystem.XRAssetImported 0.953ms
+		MonoPostProcessAllAssets: 4.284ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.471ms
+			SyncVS.PostprocessSyncProject 0.636ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.158ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.093ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.066ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 6.393ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.550ms
+	PersistCurrentRevisions: 0.469ms
+	Untracked: 7.576ms
+
+[IdleFrames] Character=BossLamPhong; GridCells=25; ValidFrames=25; ExcludedCells=0; Source=Assets/Art/Bosses/Region01/boss_lam_phong/Idle/lamphong-idle_side_right.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Importing 'GUID: d2ca9acfd3411704bab903dbe4b42b5d - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Idle/lamphong-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: d2ca9acfd3411704bab903dbe4b42b5d' -> (Import Result ID: '07c868bfe340fdd9a5724181dc4081af') in 0.677 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8f4dcb6e4edf62bddf29b98d5176b39 DependenciesID=88c344fa7825f6fad5815a513801de69 StaticDependenciesID=7518b4017c383c286e368c76f898ea49 
+Refreshing native plugins compatible for Editor in 5.43 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=e229eae060730a24a9b7784848f3834e): Total: 0.832 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=816 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.144ms
+	Scan: 9.437ms
+	Collect global state as custom dependencies: 0.408ms
+	ProcessAssetsWithTransientArtifactChanges: 0.224ms
+	CategorizeAssets: 5.134ms
+	ImportOutOfDateAssets: 797.293ms (20.819ms without children)
+		ImportManagerImport: 678.182ms (0.806ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.313ms
+		ReloadImportedAssets: 0.363ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.763ms
+		ImportSchedulerStart: 96.152ms
+	PostProcessAllAssets: 4.779ms
+		XRBuildSystem.XRAssetImported 0.933ms
+		MonoPostProcessAllAssets: 3.679ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.898ms
+			SyncVS.PostprocessSyncProject 0.580ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.141ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.089ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.077ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.055ms
+	PostAssetChangesProfiler: 5.669ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.650ms
+	UnloadStreamsBegin: 0.084ms
+	PersistCurrentRevisions: 0.441ms
+	Untracked: 7.336ms
+
+Importing 'GUID: d2ca9acfd3411704bab903dbe4b42b5d - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Idle/lamphong-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: d2ca9acfd3411704bab903dbe4b42b5d' -> (Import Result ID: '07c868bfe340fdd9a5724181dc4081af') in 0.641 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8f4dcb6e4edf62bddf29b98d5176b39 DependenciesID=88c344fa7825f6fad5815a513801de69 StaticDependenciesID=7518b4017c383c286e368c76f898ea49 
+Refreshing native plugins compatible for Editor in 5.53 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=31be638093ee33e4cb6d46b2641cdb0e): Total: 0.796 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=780 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.155ms
+	Scan: 10.610ms
+	Collect global state as custom dependencies: 0.318ms
+	ProcessAssetsWithTransientArtifactChanges: 0.192ms
+	CategorizeAssets: 4.796ms
+	ImportOutOfDateAssets: 761.796ms (20.782ms without children)
+		ImportManagerImport: 642.693ms (0.759ms without children)
+		UnloadImportedAssets: 0.404ms
+		ReloadImportedAssets: 0.370ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.848ms
+		ImportSchedulerStart: 96.008ms
+	PostProcessAllAssets: 4.750ms
+		XRBuildSystem.XRAssetImported 0.910ms
+		MonoPostProcessAllAssets: 3.700ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.861ms
+			SyncVS.PostprocessSyncProject 0.616ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.148ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.089ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.067ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.065ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+	PostAssetChangesProfiler: 5.779ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.605ms
+	PersistCurrentRevisions: 0.469ms
+	Untracked: 6.090ms
+
+Importing 'GUID: c33a569d9b563904f86b14d361b14eef - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Attack/lamphong-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: c33a569d9b563904f86b14d361b14eef' -> (Import Result ID: '217318bd19984afb4aff72ad34c738b5') in 0.660 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23de6469e9636785c63abfce11e2314e DependenciesID=f6adc3ad50ffa6798d15ebe5b14a7285 StaticDependenciesID=45d2dcbe8aafc6c706b4c6706fa75713 
+Refreshing native plugins compatible for Editor in 6.68 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=440bfbb1ca925b4408c6503cc0dceb84): Total: 0.823 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=805 ms
+		Asset DB Callback time: managed=4 ms, native=8 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.168ms
+	Scan: 10.763ms
+	Collect global state as custom dependencies: 0.350ms
+	ProcessAssetsWithTransientArtifactChanges: 0.180ms
+	CategorizeAssets: 4.736ms
+	ImportOutOfDateAssets: 784.673ms (20.802ms without children)
+		ImportManagerImport: 662.191ms (1.120ms without children)
+			UpdateCategorizedAssets: 0.100ms
+		UnloadImportedAssets: 0.284ms
+		ReloadImportedAssets: 0.427ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.639ms
+		ImportSchedulerStart: 99.698ms
+	PostProcessAllAssets: 5.846ms
+		XRBuildSystem.XRAssetImported 1.168ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.065ms
+		MonoPostProcessAllAssets: 4.448ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.337ms
+			SyncVS.PostprocessSyncProject 0.701ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.176ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.109ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.080ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.080ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.072ms
+	PostAssetChangesProfiler: 6.983ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.544ms
+	UnloadStreamsBegin: 0.111ms
+	PersistCurrentRevisions: 0.581ms
+	Untracked: 7.586ms
+
+Importing 'GUID: c33a569d9b563904f86b14d361b14eef - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Attack/lamphong-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: c33a569d9b563904f86b14d361b14eef' -> (Import Result ID: '217318bd19984afb4aff72ad34c738b5') in 0.641 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23de6469e9636785c63abfce11e2314e DependenciesID=f6adc3ad50ffa6798d15ebe5b14a7285 StaticDependenciesID=45d2dcbe8aafc6c706b4c6706fa75713 
+Refreshing native plugins compatible for Editor in 6.03 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=b7c44442716c68b498bb5d86630476fc): Total: 0.802 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=785 ms
+		Asset DB Callback time: managed=4 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.163ms
+	Scan: 10.629ms
+	Collect global state as custom dependencies: 0.387ms
+	ProcessAssetsWithTransientArtifactChanges: 0.200ms
+	CategorizeAssets: 6.024ms
+	ImportOutOfDateAssets: 764.807ms (24.623ms without children)
+		ImportManagerImport: 643.213ms (0.890ms without children)
+		ReloadNativeAssets: 0.057ms
+		UnloadImportedAssets: 0.400ms
+		ReloadImportedAssets: 0.460ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.923ms
+		ImportSchedulerStart: 94.576ms
+	PostProcessAllAssets: 5.643ms
+		XRBuildSystem.XRAssetImported 1.156ms
+		MonoPostProcessAllAssets: 4.317ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.153ms
+			SyncVS.PostprocessSyncProject 0.667ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.224ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.108ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.091ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.078ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.072ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 6.297ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.594ms
+	PersistCurrentRevisions: 0.520ms
+	Untracked: 6.872ms
+
+Importing 'GUID: 41eccb05c445c5046bdb9d7fd0c41fa4 - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Death/lamphong-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 41eccb05c445c5046bdb9d7fd0c41fa4' -> (Import Result ID: 'be272b372dc37ed44423ada28f1eb08e') in 0.612 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d98dd4b0c1404c0e78be74df81a12b3 DependenciesID=a6cf449c86fae24bee55e52f1209902c StaticDependenciesID=c70f9833a880a810907d6b863d19f37d 
+Refreshing native plugins compatible for Editor in 5.06 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=c608cb9e05f61dc4db8357588e0e8304): Total: 0.791 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=776 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.314ms
+	Scan: 21.186ms
+	Collect global state as custom dependencies: 0.668ms
+	ProcessAssetsWithTransientArtifactChanges: 0.269ms
+	CategorizeAssets: 8.894ms
+	ImportOutOfDateAssets: 737.248ms (26.249ms without children)
+		ImportManagerImport: 614.167ms (0.810ms without children)
+		ReloadNativeAssets: 0.083ms
+		UnloadImportedAssets: 0.611ms
+		ReloadImportedAssets: 0.409ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.604ms
+		ImportSchedulerStart: 93.519ms
+	PostProcessAllAssets: 4.510ms
+		XRBuildSystem.XRAssetImported 0.840ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.099ms
+		MonoPostProcessAllAssets: 3.435ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.833ms
+			SyncVS.PostprocessSyncProject 0.550ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.128ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.086ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.062ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.060ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 5.294ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.839ms
+	UnloadStreamsBegin: 0.138ms
+	PersistCurrentRevisions: 0.427ms
+	Untracked: 10.754ms
+
+Importing 'GUID: 41eccb05c445c5046bdb9d7fd0c41fa4 - Path: Assets/Art/Bosses/Region01/boss_lam_phong/Death/lamphong-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 41eccb05c445c5046bdb9d7fd0c41fa4' -> (Import Result ID: 'be272b372dc37ed44423ada28f1eb08e') in 0.659 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d98dd4b0c1404c0e78be74df81a12b3 DependenciesID=a6cf449c86fae24bee55e52f1209902c StaticDependenciesID=c70f9833a880a810907d6b863d19f37d 
+Refreshing native plugins compatible for Editor in 5.47 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=38854cade3a4b0f48bc4aede5657b04a): Total: 0.818 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=802 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.141ms
+	Scan: 10.257ms
+	Collect global state as custom dependencies: 0.331ms
+	ProcessAssetsWithTransientArtifactChanges: 0.193ms
+	CategorizeAssets: 5.662ms
+	ImportOutOfDateAssets: 783.507ms (29.738ms without children)
+		ImportManagerImport: 660.820ms (0.791ms without children)
+		ReloadNativeAssets: 0.057ms
+		UnloadImportedAssets: 0.415ms
+		ReloadImportedAssets: 0.353ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.155ms
+		ImportSchedulerStart: 90.303ms
+	PostProcessAllAssets: 4.551ms
+		XRBuildSystem.XRAssetImported 0.790ms
+		MonoPostProcessAllAssets: 3.629ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.947ms
+			SyncVS.PostprocessSyncProject 0.580ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.127ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.086ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.060ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 5.722ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.470ms
+	PersistCurrentRevisions: 0.394ms
+	Untracked: 6.532ms
+
+[IdleFrames] Character=BossThanhVan; GridCells=25; ValidFrames=25; ExcludedCells=0; Source=Assets/Art/Bosses/Region01/boss_thanh_van/Idle/thanhvan-idle_side_right.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Importing 'GUID: 67482c71cb8965749b454307495d0a6a - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Idle/thanhvan-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 67482c71cb8965749b454307495d0a6a' -> (Import Result ID: '1d892802672cebddd572d1e50e1f8b8c') in 0.627 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de53bed1e86b76257c099f5e7d144d5c DependenciesID=575136ffaa78e298c644acc1c448baf7 StaticDependenciesID=55f6d55708397019b4dacffeca411a3c 
+Refreshing native plugins compatible for Editor in 5.79 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=170f1b3b13dcb8e44ab2de814c962418): Total: 0.774 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=757 ms
+		Asset DB Callback time: managed=4 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.140ms
+	Scan: 8.845ms
+	Collect global state as custom dependencies: 0.378ms
+	ProcessAssetsWithTransientArtifactChanges: 0.210ms
+	CategorizeAssets: 4.920ms
+	ImportOutOfDateAssets: 739.367ms (18.179ms without children)
+		ImportManagerImport: 628.786ms (0.799ms without children)
+		UnloadImportedAssets: 0.277ms
+		ReloadImportedAssets: 0.365ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.661ms
+		ImportSchedulerStart: 90.406ms
+	PostProcessAllAssets: 5.191ms
+		XRBuildSystem.XRAssetImported 0.957ms
+		MonoPostProcessAllAssets: 4.063ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.060ms
+			SyncVS.PostprocessSyncProject 0.657ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.162ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.110ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.096ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.089ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 6.042ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.429ms
+	UnloadStreamsBegin: 0.089ms
+	PersistCurrentRevisions: 0.490ms
+	Untracked: 8.219ms
+
+Importing 'GUID: 67482c71cb8965749b454307495d0a6a - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Idle/thanhvan-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 67482c71cb8965749b454307495d0a6a' -> (Import Result ID: '1d892802672cebddd572d1e50e1f8b8c') in 0.609 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de53bed1e86b76257c099f5e7d144d5c DependenciesID=575136ffaa78e298c644acc1c448baf7 StaticDependenciesID=55f6d55708397019b4dacffeca411a3c 
+Refreshing native plugins compatible for Editor in 4.63 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=cdea66d8875f929418fff740458bc853): Total: 0.781 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=767 ms
+		Asset DB Callback time: managed=3 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.215ms
+	Scan: 11.613ms
+	Collect global state as custom dependencies: 0.427ms
+	ProcessAssetsWithTransientArtifactChanges: 0.232ms
+	CategorizeAssets: 5.438ms
+	ImportOutOfDateAssets: 746.252ms (21.265ms without children)
+		ImportManagerImport: 610.361ms (0.765ms without children)
+		ReloadNativeAssets: 0.056ms
+		UnloadImportedAssets: 0.442ms
+		ReloadImportedAssets: 0.390ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.672ms
+		ImportSchedulerStart: 112.443ms
+	PostProcessAllAssets: 3.950ms
+		XRBuildSystem.XRAssetImported 0.757ms
+		MonoPostProcessAllAssets: 3.072ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.606ms
+			SyncVS.PostprocessSyncProject 0.483ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.111ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.082ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.056ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 4.889ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.658ms
+	PersistCurrentRevisions: 0.389ms
+	Untracked: 6.609ms
+
+Importing 'GUID: 40d889fdfb0fc5240b59776f61865230 - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Attack/thanhvan-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 40d889fdfb0fc5240b59776f61865230' -> (Import Result ID: '229a76c3b95839d26e1fc180a04cddda') in 0.613 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b26846087f1d6c1a4b0ae889834d09c3 DependenciesID=b30da14f849c95b2a1eeb42d7a07c72b StaticDependenciesID=0469d1ae8118ef8c53d0ef30f05faf31 
+Refreshing native plugins compatible for Editor in 5.80 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=74a55a0b7136f2d4881047c5510485a1): Total: 0.763 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=747 ms
+		Asset DB Callback time: managed=4 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.155ms
+	Scan: 8.923ms
+	Collect global state as custom dependencies: 0.293ms
+	ProcessAssetsWithTransientArtifactChanges: 0.242ms
+	CategorizeAssets: 4.854ms
+	ImportOutOfDateAssets: 728.821ms (17.884ms without children)
+		ImportManagerImport: 614.391ms (0.768ms without children)
+		UnloadImportedAssets: 0.280ms
+		ReloadImportedAssets: 0.395ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.535ms
+		ImportSchedulerStart: 94.673ms
+	PostProcessAllAssets: 5.203ms
+		XRBuildSystem.XRAssetImported 0.977ms
+		MonoPostProcessAllAssets: 4.041ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.172ms
+			SyncVS.PostprocessSyncProject 0.618ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.155ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.097ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.071ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.070ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 6.072ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.481ms
+	UnloadStreamsBegin: 0.095ms
+	PersistCurrentRevisions: 0.490ms
+	Untracked: 7.665ms
+
+Importing 'GUID: 40d889fdfb0fc5240b59776f61865230 - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Attack/thanhvan-atk_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 40d889fdfb0fc5240b59776f61865230' -> (Import Result ID: '229a76c3b95839d26e1fc180a04cddda') in 0.637 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b26846087f1d6c1a4b0ae889834d09c3 DependenciesID=b30da14f849c95b2a1eeb42d7a07c72b StaticDependenciesID=0469d1ae8118ef8c53d0ef30f05faf31 
+Refreshing native plugins compatible for Editor in 5.75 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=e3d3ba74065e3c24f87ae1529042e0a8): Total: 0.806 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=790 ms
+		Asset DB Callback time: managed=3 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.174ms
+	Scan: 11.176ms
+	Collect global state as custom dependencies: 0.371ms
+	ProcessAssetsWithTransientArtifactChanges: 0.178ms
+	CategorizeAssets: 4.635ms
+	ImportOutOfDateAssets: 770.279ms (30.488ms without children)
+		ImportManagerImport: 638.381ms (0.766ms without children)
+		UnloadImportedAssets: 0.393ms
+		ReloadImportedAssets: 0.403ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.754ms
+		ImportSchedulerStart: 99.201ms
+	PostProcessAllAssets: 5.051ms
+		XRBuildSystem.XRAssetImported 1.030ms
+		MonoPostProcessAllAssets: 3.866ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.037ms
+			SyncVS.PostprocessSyncProject 0.627ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.139ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.090ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.073ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.064ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.057ms
+	PostAssetChangesProfiler: 6.034ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.912ms
+	PersistCurrentRevisions: 0.462ms
+	Untracked: 6.545ms
+
+Importing 'GUID: 5eface116e1643d4eada7445d47be6bc - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Death/thanhvan-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 5eface116e1643d4eada7445d47be6bc' -> (Import Result ID: 'da4e9056397f244d4ecd8097f5fe6f4e') in 0.614 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25ddf8854b8d52549fc80a49d40dfe59 DependenciesID=cf4ecafa69ecaf5759b63fc1c371fe19 StaticDependenciesID=55d8e298ffec9f516de1524066a9f41d 
+Refreshing native plugins compatible for Editor in 5.95 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=a0231c5b71e0dac468b729dedb0f827f): Total: 0.790 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=774 ms
+		Asset DB Callback time: managed=3 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.290ms
+	Scan: 19.656ms
+	Collect global state as custom dependencies: 0.671ms
+	ProcessAssetsWithTransientArtifactChanges: 0.218ms
+	CategorizeAssets: 5.468ms
+	ImportOutOfDateAssets: 741.447ms (26.903ms without children)
+		ImportManagerImport: 615.734ms (0.763ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.328ms
+		ReloadImportedAssets: 0.400ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.795ms
+		ImportSchedulerStart: 96.622ms
+	PostProcessAllAssets: 4.916ms
+		XRBuildSystem.XRAssetImported 0.916ms
+		MonoPostProcessAllAssets: 3.826ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.015ms
+			SyncVS.PostprocessSyncProject 0.648ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.138ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.092ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.069ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.067ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 6.227ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.832ms
+	UnloadStreamsBegin: 0.189ms
+	PersistCurrentRevisions: 0.471ms
+	Untracked: 10.036ms
+
+Importing 'GUID: 5eface116e1643d4eada7445d47be6bc - Path: Assets/Art/Bosses/Region01/boss_thanh_van/Death/thanhvan-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 5eface116e1643d4eada7445d47be6bc' -> (Import Result ID: 'da4e9056397f244d4ecd8097f5fe6f4e') in 0.630 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25ddf8854b8d52549fc80a49d40dfe59 DependenciesID=cf4ecafa69ecaf5759b63fc1c371fe19 StaticDependenciesID=55d8e298ffec9f516de1524066a9f41d 
+Refreshing native plugins compatible for Editor in 4.42 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=40d1607201d91a54b8e3b00d1a011e83): Total: 0.783 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=17 ms, native=755 ms
+		Asset DB Callback time: managed=4 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.197ms
+	Scan: 11.991ms
+	Collect global state as custom dependencies: 0.371ms
+	ProcessAssetsWithTransientArtifactChanges: 0.202ms
+	CategorizeAssets: 5.500ms
+	ImportOutOfDateAssets: 746.941ms (23.177ms without children)
+		ImportManagerImport: 631.343ms (0.775ms without children)
+		ReloadNativeAssets: 0.052ms
+		UnloadImportedAssets: 0.366ms
+		ReloadImportedAssets: 0.421ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.706ms
+		ImportSchedulerStart: 90.285ms
+	PostProcessAllAssets: 5.377ms
+		XRBuildSystem.XRAssetImported 0.747ms
+		MonoPostProcessAllAssets: 4.505ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.080ms
+			SyncVS.PostprocessSyncProject 1.006ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.131ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.109ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.083ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.060ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.057ms
+	PostAssetChangesProfiler: 4.650ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.987ms
+	PersistCurrentRevisions: 0.381ms
+	Untracked: 6.275ms
+
+[IdleFrames] Character=BossTuHa; GridCells=25; ValidFrames=25; ExcludedCells=0; Source=Assets/Art/Bosses/Region01/boss_tu_ha/Idle/tuha-idle_side_right.png.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:FilterVisibleIdleFrames (Match3RPG.Editor.CharacterContentBuilder/SheetDefinition) (at Assets/Editor/CharacterContentBuilder.cs:481)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:101)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 481)
+
+Importing 'GUID: 1b387216f76a16848a7afc254b837fa4 - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Idle/tuha-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 1b387216f76a16848a7afc254b837fa4' -> (Import Result ID: '61a4cb2959332f142c2bb59a45a126e5') in 0.720 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6da8f4d73ca61eef389b30698785040f DependenciesID=63e7eb27d819a057e5353aa3b13162e8 StaticDependenciesID=04711b5c39dfe42afb918c9740c95cf5 
+Refreshing native plugins compatible for Editor in 4.63 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=01482d26418fede4484974732ccf62ff): Total: 0.880 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=863 ms
+		Asset DB Callback time: managed=4 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.148ms
+	Scan: 9.576ms
+	Collect global state as custom dependencies: 0.470ms
+	ProcessAssetsWithTransientArtifactChanges: 0.217ms
+	CategorizeAssets: 5.347ms
+	ImportOutOfDateAssets: 843.598ms (20.110ms without children)
+		ImportManagerImport: 722.175ms (0.802ms without children)
+		ReloadNativeAssets: 0.066ms
+		UnloadImportedAssets: 0.367ms
+		ReloadImportedAssets: 0.387ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.027ms
+		ImportSchedulerStart: 98.839ms
+	PostProcessAllAssets: 6.092ms
+		XRBuildSystem.XRAssetImported 0.974ms
+		MonoPostProcessAllAssets: 4.936ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.333ms
+			SyncVS.PostprocessSyncProject 1.151ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.186ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.095ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.066ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.065ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.060ms
+	PostAssetChangesProfiler: 4.850ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.542ms
+	UnloadStreamsBegin: 0.093ms
+	PersistCurrentRevisions: 0.469ms
+	Untracked: 8.104ms
+
+Importing 'GUID: 1b387216f76a16848a7afc254b837fa4 - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Idle/tuha-idle_side_right.png' with importer (TextureImporter)
+Imported 'GUID: 1b387216f76a16848a7afc254b837fa4' -> (Import Result ID: '61a4cb2959332f142c2bb59a45a126e5') in 0.730 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6da8f4d73ca61eef389b30698785040f DependenciesID=63e7eb27d819a057e5353aa3b13162e8 StaticDependenciesID=04711b5c39dfe42afb918c9740c95cf5 
+Refreshing native plugins compatible for Editor in 5.66 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=d38553c7e87976241bc390aec4550866): Total: 0.885 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=867 ms
+		Asset DB Callback time: managed=5 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.132ms
+	Scan: 9.418ms
+	Collect global state as custom dependencies: 0.348ms
+	ProcessAssetsWithTransientArtifactChanges: 0.179ms
+	CategorizeAssets: 5.085ms
+	ImportOutOfDateAssets: 849.385ms (21.043ms without children)
+		ImportManagerImport: 731.707ms (0.754ms without children)
+		UnloadImportedAssets: 0.380ms
+		ReloadImportedAssets: 0.426ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.742ms
+		ImportSchedulerStart: 94.451ms
+	PostProcessAllAssets: 6.651ms
+		XRBuildSystem.XRAssetImported 0.957ms
+		MonoPostProcessAllAssets: 5.554ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.487ms
+			SyncVS.PostprocessSyncProject 1.537ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.133ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.088ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.066ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.063ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.056ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 5.902ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.654ms
+	PersistCurrentRevisions: 0.505ms
+	Untracked: 6.219ms
+
+Importing 'GUID: f64411d473231624783f367be32619a1 - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Attack/tuha-atk_side_right2.png' with importer (TextureImporter)
+Imported 'GUID: f64411d473231624783f367be32619a1' -> (Import Result ID: '59ef4dbf8359b5e0b038a30be95e413f') in 0.706 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95f18e2d6b5adf19bb6fa5188a3ae3bd DependenciesID=a21b92d5db4ef02f14a78a57a93f0579 StaticDependenciesID=ebd1c71b4a7126691a8941c7d82f189b 
+Refreshing native plugins compatible for Editor in 5.74 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=7c4ec6b1c407c164191e46f3b4493fac): Total: 0.862 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=844 ms
+		Asset DB Callback time: managed=5 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.160ms
+	Scan: 9.854ms
+	Collect global state as custom dependencies: 0.324ms
+	ProcessAssetsWithTransientArtifactChanges: 0.177ms
+	CategorizeAssets: 4.790ms
+	ImportOutOfDateAssets: 824.852ms (17.328ms without children)
+		ImportManagerImport: 707.902ms (0.848ms without children)
+		UnloadImportedAssets: 0.284ms
+		ReloadImportedAssets: 0.394ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.629ms
+		ImportSchedulerStart: 97.652ms
+	PostProcessAllAssets: 6.525ms
+		XRBuildSystem.XRAssetImported 0.829ms
+		MonoPostProcessAllAssets: 5.532ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.674ms
+			SyncVS.PostprocessSyncProject 1.343ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.158ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.155ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.096ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.091ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.071ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.065ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 6.022ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.492ms
+	UnloadStreamsBegin: 0.096ms
+	PersistCurrentRevisions: 0.442ms
+	Untracked: 8.622ms
+
+Importing 'GUID: f64411d473231624783f367be32619a1 - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Attack/tuha-atk_side_right2.png' with importer (TextureImporter)
+Imported 'GUID: f64411d473231624783f367be32619a1' -> (Import Result ID: '59ef4dbf8359b5e0b038a30be95e413f') in 0.960 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95f18e2d6b5adf19bb6fa5188a3ae3bd DependenciesID=a21b92d5db4ef02f14a78a57a93f0579 StaticDependenciesID=ebd1c71b4a7126691a8941c7d82f189b 
+Refreshing native plugins compatible for Editor in 7.42 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=b45b6101ae9fbdd4c89f8c853bc07db1): Total: 1.118 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=242 ms, native=861 ms
+		Asset DB Callback time: managed=4 ms, native=9 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.172ms
+	Scan: 11.178ms
+	Collect global state as custom dependencies: 0.330ms
+	ProcessAssetsWithTransientArtifactChanges: 0.196ms
+	CategorizeAssets: 5.002ms
+	ImportOutOfDateAssets: 1078.174ms (18.969ms without children)
+		ImportManagerImport: 962.093ms (0.775ms without children)
+		ReloadNativeAssets: 0.051ms
+		UnloadImportedAssets: 0.371ms
+		ReloadImportedAssets: 0.412ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.615ms
+		ImportSchedulerStart: 95.063ms
+	PostProcessAllAssets: 6.198ms
+		XRBuildSystem.XRAssetImported 1.130ms
+		MonoPostProcessAllAssets: 4.899ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.770ms
+			SyncVS.PostprocessSyncProject 0.762ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.168ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.104ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.079ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.077ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.070ms
+	PostAssetChangesProfiler: 7.747ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.986ms
+	PersistCurrentRevisions: 0.660ms
+	Untracked: 6.974ms
+
+Importing 'GUID: cabc3738bb41a6d459528273bc69b64d - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Death/tuha-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: cabc3738bb41a6d459528273bc69b64d' -> (Import Result ID: '7a29bbd257f3307555bc9b490b33ef6c') in 0.603 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0294b7b164a8c71b31ab99638e25a96f DependenciesID=fb92ca58db2eea731e2290b3b2719d0a StaticDependenciesID=eb9b3431c9e7eb570c31dfa6fa5b6cbf 
+Refreshing native plugins compatible for Editor in 5.05 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=532142a958a7aa54a88bbd4e18897b6d): Total: 0.757 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=742 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.322ms
+	Scan: 10.441ms
+	Collect global state as custom dependencies: 0.300ms
+	ProcessAssetsWithTransientArtifactChanges: 0.174ms
+	CategorizeAssets: 4.790ms
+	ImportOutOfDateAssets: 722.322ms (17.254ms without children)
+		ImportManagerImport: 604.596ms (0.750ms without children)
+		UnloadImportedAssets: 0.325ms
+		ReloadImportedAssets: 0.410ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.445ms
+		ImportSchedulerStart: 98.647ms
+	PostProcessAllAssets: 4.553ms
+		XRBuildSystem.XRAssetImported 0.809ms
+		MonoPostProcessAllAssets: 3.589ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.979ms
+			SyncVS.PostprocessSyncProject 0.562ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.138ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.085ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.060ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.060ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 5.309ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.830ms
+	UnloadStreamsBegin: 0.196ms
+	PersistCurrentRevisions: 0.437ms
+	Untracked: 7.311ms
+
+Importing 'GUID: cabc3738bb41a6d459528273bc69b64d - Path: Assets/Art/Bosses/Region01/boss_tu_ha/Death/tuha-die_side_right.png' with importer (TextureImporter)
+Imported 'GUID: cabc3738bb41a6d459528273bc69b64d' -> (Import Result ID: '7a29bbd257f3307555bc9b490b33ef6c') in 0.619 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0294b7b164a8c71b31ab99638e25a96f DependenciesID=fb92ca58db2eea731e2290b3b2719d0a StaticDependenciesID=eb9b3431c9e7eb570c31dfa6fa5b6cbf 
+Refreshing native plugins compatible for Editor in 5.11 ms, found 6 plugins.
+
+Asset Pipeline Refresh (id=c7ddfe65b496833418c82f474736caeb): Total: 0.790 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=775 ms
+		Asset DB Callback time: managed=3 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2523, non-scripts=6684
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 7
+	ApplyChangesToAssetFolders: 0.147ms
+	Scan: 9.623ms
+	Collect global state as custom dependencies: 0.313ms
+	ProcessAssetsWithTransientArtifactChanges: 0.266ms
+	CategorizeAssets: 8.705ms
+	ImportOutOfDateAssets: 752.462ms (29.629ms without children)
+		ImportManagerImport: 621.078ms (0.912ms without children)
+		ReloadNativeAssets: 0.138ms
+		UnloadImportedAssets: 0.576ms
+		ReloadImportedAssets: 0.467ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.651ms
+		ImportSchedulerStart: 98.371ms
+	PostProcessAllAssets: 4.268ms
+		XRBuildSystem.XRAssetImported 0.790ms
+		MonoPostProcessAllAssets: 3.357ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.762ms
+			SyncVS.PostprocessSyncProject 0.509ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.150ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.081ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.063ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 0.056ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.055ms
+	PostAssetChangesProfiler: 5.356ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.515ms
+	PersistCurrentRevisions: 0.434ms
+	Untracked: 8.167ms
+
+[IdleAnimation] Character=Hero2; Frames=25; FPS=8; Duration=3.125s; FinalKey=3.000s; Loop=True.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildAnimationSet (string,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>) (at Assets/Editor/CharacterContentBuilder.cs:404)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:151)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 404)
+
+[HeroAnimationClip] State=Idle; Clip=Assets/Animations/Characters/Hero2/Hero2_Idle.anim; Frames=Hero2_Idle_00, Hero2_Idle_01, Hero2_Idle_02, Hero2_Idle_03, Hero2_Idle_04, Hero2_Idle_05, Hero2_Idle_06, Hero2_Idle_07, Hero2_Idle_08, Hero2_Idle_09, Hero2_Idle_10, Hero2_Idle_11, Hero2_Idle_12, Hero2_Idle_13, Hero2_Idle_14, Hero2_Idle_15, Hero2_Idle_16, Hero2_Idle_17, Hero2_Idle_18, Hero2_Idle_19, Hero2_Idle_20, Hero2_Idle_21, Hero2_Idle_22, Hero2_Idle_23, Hero2_Idle_24
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildAnimationSet (string,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>) (at Assets/Editor/CharacterContentBuilder.cs:410)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:151)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 410)
+
+[HeroAnimationClip] State=Attack; Clip=Assets/Animations/Characters/Hero2/Hero2_Attack.anim; Frames=Hero2_Attack_00, Hero2_Attack_01, Hero2_Attack_02, Hero2_Attack_03, Hero2_Attack_04, Hero2_Attack_05, Hero2_Attack_06, Hero2_Attack_07, Hero2_Attack_08, Hero2_Attack_09, Hero2_Attack_10, Hero2_Attack_11, Hero2_Attack_12, Hero2_Attack_13, Hero2_Attack_14, Hero2_Attack_15, Hero2_Attack_16, Hero2_Attack_17, Hero2_Attack_18, Hero2_Attack_19, Hero2_Attack_20, Hero2_Attack_21, Hero2_Attack_22, Hero2_Attack_23, Hero2_Attack_24
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildAnimationSet (string,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>) (at Assets/Editor/CharacterContentBuilder.cs:410)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:151)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 410)
+
+Importing 'GUID: e56f04b26d2184540abce42a1db33e1a - Path: Assets/Animations/Characters/Hero2/Hero2_Skill.anim' with importer (NativeFormatImporter)
+Imported 'GUID: e56f04b26d2184540abce42a1db33e1a' -> (Import Result ID: 'd49953c895ed04f320cf4c896686b419') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a3e7203c5ea82ddcd74f3bfe1c837670 DependenciesID=222cfad925632fa6231946be91da9a69 StaticDependenciesID=85b655720b48d788002c438e277d0a55 
+Refreshing native plugins compatible for Editor in 5.71 ms, found 6 plugins.
+Asset Pipeline Refresh (id=1609e924c6697334da5c3f9012ef2197): Total: 0.244 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[HeroAnimationClip] State=Skill; Clip=Assets/Animations/Characters/Hero2/Hero2_Skill.anim; Frames=Hero2_Skill_00, Hero2_Skill_01, Hero2_Skill_02, Hero2_Skill_03, Hero2_Skill_04, Hero2_Skill_05, Hero2_Skill_06, Hero2_Skill_07, Hero2_Skill_08, Hero2_Skill_09, Hero2_Skill_10, Hero2_Skill_11, Hero2_Skill_12, Hero2_Skill_13, Hero2_Skill_14, Hero2_Skill_15, Hero2_Skill_16, Hero2_Skill_17, Hero2_Skill_18, Hero2_Skill_19, Hero2_Skill_20, Hero2_Skill_21, Hero2_Skill_22, Hero2_Skill_23, Hero2_Skill_24
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildAnimationSet (string,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>) (at Assets/Editor/CharacterContentBuilder.cs:410)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:151)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 410)
+
+[HeroAnimationClip] State=Death; Clip=Assets/Animations/Characters/Hero2/Hero2_Death.anim; Frames=Hero2_Death_00, Hero2_Death_01, Hero2_Death_02, Hero2_Death_03, Hero2_Death_04, Hero2_Death_05, Hero2_Death_06, Hero2_Death_07, Hero2_Death_08, Hero2_Death_09, Hero2_Death_10, Hero2_Death_11, Hero2_Death_12, Hero2_Death_13, Hero2_Death_14, Hero2_Death_15, Hero2_Death_16, Hero2_Death_17, Hero2_Death_18, Hero2_Death_19, Hero2_Death_20, Hero2_Death_21, Hero2_Death_22, Hero2_Death_23, Hero2_Death_24
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildAnimationSet (string,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>) (at Assets/Editor/CharacterContentBuilder.cs:410)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:151)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 410)
+
+Refreshing native plugins compatible for Editor in 5.30 ms, found 6 plugins.
+Asset Pipeline Refresh (id=a7b4f29531220394e90882cbebca52bf): Total: 0.197 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: abc28a2cf9e68ce4bb239fecc4203dda - Path: Assets/Animations/Characters/Hero2/Hero2.controller' with importer (NativeFormatImporter)
+Imported 'GUID: abc28a2cf9e68ce4bb239fecc4203dda' -> (Import Result ID: '9e064da914137fa020e98f88cb4e5805') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4e321de3325d09b525532f579aa83c98 DependenciesID=70a8043a5210ebcd5dcc555397496bb1 StaticDependenciesID=9d8ec2a0174a9e8a6332acc99b0ade13 
+Refreshing native plugins compatible for Editor in 4.60 ms, found 6 plugins.
+Asset Pipeline Refresh (id=773b7dc0735df6e40a7c7d4873146ea0): Total: 0.240 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[HeroBodySize] IdleFrameBodyHeight=307px; AttackFrameBodyHeight=307px; IdleNormalization=1.0000; Attack is the reference.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:BuildHeroData (string,Match3RPG.Battle.CharacterAnimationSet,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, UnityEngine.Sprite[]>,System.Collections.Generic.Dictionary`2<Match3RPG.Battle.BattleCharacterAnimState, int>) (at Assets/Editor/CharacterContentBuilder.cs:515)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:153)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 515)
+
+Built Hero2: 25 Idle and 25 Attack frames; generated animation set Assets/Animations/Characters/Hero2/Hero2AnimationSet.asset.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Match3RPG.Editor.CharacterContentBuilder:Build () (at Assets/Editor/CharacterContentBuilder.cs:156)
+
+(Filename: Assets/Editor/CharacterContentBuilder.cs Line: 156)
+
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: 'd6c220e8328cca2812b8dd9b7a4f5cf1') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4647dd083cfc32cebcd7526e8846440c DependenciesID=df9c273432c35a1de3ecad187e49b04e StaticDependenciesID=9ef3ed44174a745934b69274fbdb45f1 
+Importing 'GUID: 71ceaa09561195649be4a6902631fa5d - Path: Assets/Animations/Characters/Hero2/Hero2_Attack.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 71ceaa09561195649be4a6902631fa5d' -> (Import Result ID: 'b0e60d6af47a196b98b2dfcc489d80ef') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d68ea030791bd7813e0662673a7047d2 DependenciesID=113f96063064969d8a2466ece3e41169 StaticDependenciesID=956a17a57ff444be205d7fad153cd3b4 
+Importing 'GUID: 3318cbbe7d5aa1e4f8b18ed164689da4 - Path: Assets/Animations/Characters/Hero2/Hero2_Idle.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 3318cbbe7d5aa1e4f8b18ed164689da4' -> (Import Result ID: '8e3e4af57c5dd30e6e61753fb03a570b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=466320483f29a92e5dd1468b72588e88 DependenciesID=57294cc0ac55f000757061cea90ffa18 StaticDependenciesID=5e7743801e9c53bc93d612bb3c4ddd74 
+Importing 'GUID: e56f04b26d2184540abce42a1db33e1a - Path: Assets/Animations/Characters/Hero2/Hero2_Skill.anim' with importer (NativeFormatImporter)
+Imported 'GUID: e56f04b26d2184540abce42a1db33e1a' -> (Import Result ID: '8f9e7068fb7847cc1933110c5cf25995') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a3e7203c5ea82ddcd74f3bfe1c837670 DependenciesID=7f6975b4bd951dbad0e9a5f727e7509c StaticDependenciesID=3b9e21b1c5955cf964a997db42115144 
+Importing 'GUID: 69698fac8bb3f094b84173962573eae1 - Path: Assets/Animations/Characters/Hero2/Hero2_Death.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 69698fac8bb3f094b84173962573eae1' -> (Import Result ID: 'b5252446b125767069e23ec24d7a5ba9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=227270aa466d01364683080dcbf9c4d5 DependenciesID=7af7987486a3137c7955dff41ad54004 StaticDependenciesID=44a0298cdcff09995923338a7cbe49b8 
+Importing 'GUID: abc28a2cf9e68ce4bb239fecc4203dda - Path: Assets/Animations/Characters/Hero2/Hero2.controller' with importer (NativeFormatImporter)
+Imported 'GUID: abc28a2cf9e68ce4bb239fecc4203dda' -> (Import Result ID: '8adcb1d81c246e526f4020eba32f135a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4e321de3325d09b525532f579aa83c98 DependenciesID=9e3a15fce3525dace74cba549e051fc7 StaticDependenciesID=746ec1cf235f55e21fc351c2db7808d5 
+Importing 'GUID: 1980b78ef16255c43a0b1635b9a22212 - Path: Assets/Animations/Characters/Hero2/Hero2AnimationSet.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1980b78ef16255c43a0b1635b9a22212' -> (Import Result ID: '8e1880b58951fef15c9b57134a18b450') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=04d82289d1149ef7b2fb26f9501b5e66 DependenciesID=4dd295beb4ac29460a275b6e377af22a StaticDependenciesID=b9dad5283733ca425ceaf18d8d34a90e 
+Importing 'GUID: 1b77a420b600fab45a858bea3fe58033 - Path: Assets/Resources/Characters/Heroes/Hero2.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1b77a420b600fab45a858bea3fe58033' -> (Import Result ID: 'abaf5ce997cd037a36cd15060f1f7387') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=5f6daa026c10104d02d0b5259ec09a19 DependenciesID=c7a90868eb048d66fe4a1af2889c438b StaticDependenciesID=87e7a3140fd283ec9b260121f2a6c0ef 
+Refreshing native plugins compatible for Editor in 5.93 ms, found 6 plugins.
+Asset Pipeline Refresh (id=f49de8c57de6c2242a3959865b531f91): Total: 0.263 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=37174ffaefe82fa4b9a06a75783be75d): Total: 0.024 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 2.1401416 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-ADMIN-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-ADMIN channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

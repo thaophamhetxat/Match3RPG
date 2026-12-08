@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: b989dd138a5a7f542a56b30845df1087
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2512832514995569239
+    second: Nuphuong-atk_side_left_0
+  - first:
+      213: -7857756181340532830
+    second: Nuphuong-atk_side_left_1
+  - first:
+      213: 2978927558118049281
+    second: Nuphuong-atk_side_left_2
+  - first:
+      213: 5083048796362231818
+    second: Nuphuong-atk_side_left_3
+  - first:
+      213: 775403471462179939
+    second: Nuphuong-atk_side_left_4
+  - first:
+      213: -4795221935761711666
+    second: Nuphuong-atk_side_left_5
+  - first:
+      213: 7247891763436342437
+    second: Nuphuong-atk_side_left_6
+  - first:
+      213: 1514692444278634826
+    second: Nuphuong-atk_side_left_7
+  - first:
+      213: -8638440310239489242
+    second: Nuphuong-atk_side_left_8
+  - first:
+      213: 1591120959061404020
+    second: Nuphuong-atk_side_left_9
+  - first:
+      213: -788045011354786032
+    second: Nuphuong-atk_side_left_10
+  - first:
+      213: 4574149227603776563
+    second: Nuphuong-atk_side_left_11
+  - first:
+      213: 3593377311837461889
+    second: Nuphuong-atk_side_left_12
+  - first:
+      213: -2434161035444106181
+    second: Nuphuong-atk_side_left_13
+  - first:
+      213: -1588113640393483588
+    second: Nuphuong-atk_side_left_14
+  - first:
+      213: 1341485188042239489
+    second: Nuphuong-atk_side_left_15
+  - first:
+      213: 1989715578945913983
+    second: Nuphuong-atk_side_left_16
+  - first:
+      213: 6577619615198474004
+    second: Nuphuong-atk_side_left_17
+  - first:
+      213: -9178240877904443998
+    second: Nuphuong-atk_side_left_18
+  - first:
+      213: -3612374426337220987
+    second: Nuphuong-atk_side_left_19
+  - first:
+      213: -3712766197508036624
+    second: Nuphuong-atk_side_left_20
+  - first:
+      213: -8716549368184691704
+    second: Nuphuong-atk_side_left_21
+  - first:
+      213: -5318015374571176669
+    second: Nuphuong-atk_side_left_22
+  - first:
+      213: 1589718521698231985
+    second: Nuphuong-atk_side_left_23
+  - first:
+      213: -52080642320129242
+    second: Nuphuong-atk_side_left_24
+  - first:
+      213: -9110285325617310782
+    second: Nuphuong-atk_side_left_25
+  - first:
+      213: 8024710189902901074
+    second: Nuphuong-atk_side_left_26
+  - first:
+      213: 8597082296141588242
+    second: Nuphuong-atk_side_left_27
+  - first:
+      213: -1548835934276092795
+    second: Nuphuong-atk_side_left_28
+  - first:
+      213: 3442238402580007368
+    second: Nuphuong-atk_side_left_29
+  - first:
+      213: -5405154455862619897
+    second: Nuphuong-atk_side_left_30
+  - first:
+      213: 6976366824879418100
+    second: Nuphuong-atk_side_left_31
+  - first:
+      213: 4368458358783163845
+    second: Nuphuong-atk_side_left_32
+  - first:
+      213: 5519245646888789484
+    second: Nuphuong-atk_side_left_33
+  - first:
+      213: -4093409916164270976
+    second: Nuphuong-atk_side_left_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 2062
+        width: 316
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752cc5cdbdf5fd220800000000000000
+      internalID: 2512832514995569239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_1
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2062
+        width: 327
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af419f9264a3f290800000000000000
+      internalID: -7857756181340532830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_2
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 2062
+        width: 378
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1068f31c4d6475920800000000000000
+      internalID: 2978927558118049281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_3
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 2062
+        width: 347
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00d52bf2fd9a8640800000000000000
+      internalID: 5083048796362231818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_4
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 2062
+        width: 421
+        height: 473
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364ab1a5959c2ca00800000000000000
+      internalID: 775403471462179939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1550
+        width: 420
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd13cb3e03f37db0800000000000000
+      internalID: -4795221935761711666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_6
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1550
+        width: 421
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac4a1a682fa59460800000000000000
+      internalID: 7247891763436342437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_7
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1550
+        width: 421
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49323db0c4450510800000000000000
+      internalID: 1514692444278634826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_8
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1550
+        width: 420
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62392c66e481e1880800000000000000
+      internalID: -8638440310239489242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_9
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1550
+        width: 354
+        height: 472
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479a887051cc41610800000000000000
+      internalID: 1591120959061404020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1038
+        width: 423
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017ed27cc3d4015f0800000000000000
+      internalID: -788045011354786032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1038
+        width: 400
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33453f4dc74aa7f30800000000000000
+      internalID: 4574149227603776563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_12
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1038
+        width: 368
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d150860ad3ed130800000000000000
+      internalID: 3593377311837461889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_13
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1235
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cc14c5f6f183ed0800000000000000
+      internalID: -2434161035444106181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_14
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 1038
+        width: 337
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbad469ee03e5f9e0800000000000000
+      internalID: -1588113640393483588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_15
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1248
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ea4b8cba9ed9210800000000000000
+      internalID: 1341485188042239489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_16
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 1038
+        width: 328
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74c12fe6c3ec9b10800000000000000
+      internalID: 1989715578945913983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_17
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1202
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41feb87b036684b50800000000000000
+      internalID: 6577619615198474004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_18
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1217
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a54989cc8650a080800000000000000
+      internalID: -9178240877904443998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_19
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1172
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586e67239944eddc0800000000000000
+      internalID: -3612374426337220987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_20
+      rect:
+        serializedVersion: 2
+        x: 2047
+        y: 1185
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7a47f70da997cc0800000000000000
+      internalID: -3712766197508036624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 743
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804223a2888980780800000000000000
+      internalID: -8716549368184691704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_22
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 526
+        width: 323
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7e90613d9236b0800000000000000
+      internalID: -5318015374571176669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_23
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 753
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6aea2a290df0610800000000000000
+      internalID: 1589718521698231985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_24
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 526
+        width: 317
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623a5d68ee8f64ff0800000000000000
+      internalID: -52080642320129242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_25
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 527
+        width: 328
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c35024c3c3c19180800000000000000
+      internalID: -9110285325617310782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_26
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 526
+        width: 305
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fae96a66f7d5f60800000000000000
+      internalID: 8024710189902901074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_27
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 526
+        width: 301
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217a15e8cc8fe4770800000000000000
+      internalID: 8597082296141588242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cfc128ced618ae0800000000000000
+      internalID: -1548835934276092795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_29
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 686
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c94df1e69945cf20800000000000000
+      internalID: 3442238402580007368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_30
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 14
+        width: 303
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701503ef8a80df4b0800000000000000
+      internalID: -5405154455862619897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_31
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 14
+        width: 307
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fae1c33aa801d060800000000000000
+      internalID: 6976366824879418100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_32
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 14
+        width: 310
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd3b537bb1ef9c30800000000000000
+      internalID: 4368458358783163845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_33
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 14
+        width: 313
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce56de27cac489c40800000000000000
+      internalID: 5519245646888789484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nuphuong-atk_side_left_34
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 14
+        width: 316
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08497fa7e594137c0800000000000000
+      internalID: -4093409916164270976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nuphuong-atk_side_left_0: 2512832514995569239
+      Nuphuong-atk_side_left_1: -7857756181340532830
+      Nuphuong-atk_side_left_10: -788045011354786032
+      Nuphuong-atk_side_left_11: 4574149227603776563
+      Nuphuong-atk_side_left_12: 3593377311837461889
+      Nuphuong-atk_side_left_13: -2434161035444106181
+      Nuphuong-atk_side_left_14: -1588113640393483588
+      Nuphuong-atk_side_left_15: 1341485188042239489
+      Nuphuong-atk_side_left_16: 1989715578945913983
+      Nuphuong-atk_side_left_17: 6577619615198474004
+      Nuphuong-atk_side_left_18: -9178240877904443998
+      Nuphuong-atk_side_left_19: -3612374426337220987
+      Nuphuong-atk_side_left_2: 2978927558118049281
+      Nuphuong-atk_side_left_20: -3712766197508036624
+      Nuphuong-atk_side_left_21: -8716549368184691704
+      Nuphuong-atk_side_left_22: -5318015374571176669
+      Nuphuong-atk_side_left_23: 1589718521698231985
+      Nuphuong-atk_side_left_24: -52080642320129242
+      Nuphuong-atk_side_left_25: -9110285325617310782
+      Nuphuong-atk_side_left_26: 8024710189902901074
+      Nuphuong-atk_side_left_27: 8597082296141588242
+      Nuphuong-atk_side_left_28: -1548835934276092795
+      Nuphuong-atk_side_left_29: 3442238402580007368
+      Nuphuong-atk_side_left_3: 5083048796362231818
+      Nuphuong-atk_side_left_30: -5405154455862619897
+      Nuphuong-atk_side_left_31: 6976366824879418100
+      Nuphuong-atk_side_left_32: 4368458358783163845
+      Nuphuong-atk_side_left_33: 5519245646888789484
+      Nuphuong-atk_side_left_34: -4093409916164270976
+      Nuphuong-atk_side_left_4: 775403471462179939
+      Nuphuong-atk_side_left_5: -4795221935761711666
+      Nuphuong-atk_side_left_6: 7247891763436342437
+      Nuphuong-atk_side_left_7: 1514692444278634826
+      Nuphuong-atk_side_left_8: -8638440310239489242
+      Nuphuong-atk_side_left_9: 1591120959061404020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

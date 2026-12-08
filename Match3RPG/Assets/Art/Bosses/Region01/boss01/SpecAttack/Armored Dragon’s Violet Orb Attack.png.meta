@@ -300,14 +300,14 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_0"
+      name: Boss01_SpecAttack_00
       rect:
         serializedVersion: 2
         x: 0
-        y: 842
-        width: 280
-        height: 280
-      alignment: 7
+        y: 841.5
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -315,21 +315,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f574a7fe5f5d90244b69b5319ec103e2
-      internalID: -2867214708340068657
+      spriteID: 1a8ffb5ae786f4343b2e425a69c8d972
+      internalID: -870937054
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_1"
+      name: Boss01_SpecAttack_01
       rect:
         serializedVersion: 2
-        x: 280
-        y: 842
-        width: 280
-        height: 280
-      alignment: 7
+        x: 280.4
+        y: 841.5
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -337,21 +337,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 070ae17248ea1684598c889dc716dadd
-      internalID: -8348243837335731724
+      spriteID: 2af31a3da31af3a4aa418e222ed436ae
+      internalID: -1312178368
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_2"
+      name: Boss01_SpecAttack_02
       rect:
         serializedVersion: 2
-        x: 560
-        y: 842
-        width: 280
-        height: 280
-      alignment: 7
+        x: 560.8
+        y: 841.5
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -359,21 +359,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 00fb067568019d84aaf22a6c7e73a321
-      internalID: -3872750960451622373
+      spriteID: e804360207928dd43b868799cdd634f3
+      internalID: -2103827899
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_3"
+      name: Boss01_SpecAttack_03
       rect:
         serializedVersion: 2
-        x: 840
-        y: 842
-        width: 280
-        height: 280
-      alignment: 7
+        x: 841.2
+        y: 841.5
+        width: 280.39996
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -381,21 +381,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ee7a4fa042fd254c9e629c2844c7fa1
-      internalID: -725707403868599633
+      spriteID: c30a3d3f030111745887845db09e9769
+      internalID: 1827910526
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_4"
+      name: Boss01_SpecAttack_04
       rect:
         serializedVersion: 2
-        x: 1120
-        y: 842
-        width: 280
-        height: 280
-      alignment: 7
+        x: 1121.6
+        y: 841.5
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -403,131 +403,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fc49f159c69bb3f41a1195a49bde1998
-      internalID: -2533750093355572048
+      spriteID: e35eff2a3efea4e4bac0f26afa2b482f
+      internalID: -1743281523
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_5"
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 562
-        width: 280
-        height: 280
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 63e6fb324ff3f6e408d8e428e8123dce
-      internalID: 4140919636168097737
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_6"
-      rect:
-        serializedVersion: 2
-        x: 280
-        y: 562
-        width: 280
-        height: 280
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: d4589382ae1c360479791595b5aebc9c
-      internalID: -4058541397971604045
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_7"
-      rect:
-        serializedVersion: 2
-        x: 560
-        y: 562
-        width: 280
-        height: 280
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: fd071036442493a489d26471dd3fbe6b
-      internalID: 7085737723320875500
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_8"
-      rect:
-        serializedVersion: 2
-        x: 840
-        y: 562
-        width: 274
-        height: 278
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 86c2413a5a199a14f93b29662a48ff57
-      internalID: 1855308512789923781
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_9"
-      rect:
-        serializedVersion: 2
-        x: 1114
-        y: 562
-        width: 286
-        height: 277
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a84f7a86de890c44296b9705a705985d
-      internalID: 4638989800244567388
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_10"
+      name: Boss01_SpecAttack_05
       rect:
         serializedVersion: 2
         x: 0
-        y: 282
-        width: 280
-        height: 280
-      alignment: 7
+        y: 561
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -535,21 +425,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e52afa6c458adcc49b7f1c3b718dc387
-      internalID: -1437217489315642106
+      spriteID: ce672b70a5a3fa043bb59b33a5448c5f
+      internalID: -510618653
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_11"
+      name: Boss01_SpecAttack_06
       rect:
         serializedVersion: 2
-        x: 280
-        y: 282
-        width: 280
-        height: 280
-      alignment: 7
+        x: 280.4
+        y: 561
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -557,21 +447,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cfaf65a585fdd7647b05403758bff3a9
-      internalID: 3207852547506635475
+      spriteID: 2eeb394d5f03c654ca5f03d31b998c29
+      internalID: 1906575762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_12"
+      name: Boss01_SpecAttack_07
       rect:
         serializedVersion: 2
-        x: 560
-        y: 282
-        width: 280
-        height: 280
-      alignment: 7
+        x: 560.8
+        y: 561
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -579,21 +469,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b49aed96f6e1b924694ae3c9a91f3be9
-      internalID: -5592376915263999955
+      spriteID: 363ceb729e1963a4cbd538af9c63bd78
+      internalID: -694524437
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_13"
+      name: Boss01_SpecAttack_08
       rect:
         serializedVersion: 2
-        x: 840
-        y: 282
-        width: 285
-        height: 278
-      alignment: 7
+        x: 841.2
+        y: 561
+        width: 280.39996
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -601,21 +491,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 043bb79ff05f3b54d98d56570b68a226
-      internalID: 2661073957637920310
+      spriteID: 7a06abdfb28b04747a98f9e9c3e182da
+      internalID: 826314871
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_14"
+      name: Boss01_SpecAttack_09
       rect:
         serializedVersion: 2
-        x: 1125
-        y: 282
-        width: 275
-        height: 282
-      alignment: 7
+        x: 1121.6
+        y: 561
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -623,21 +513,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a1097079fc3e1ac49ba38b144a5794d4
-      internalID: -4142129072987123076
+      spriteID: 141c941edaa9de94daebd522ee43f25f
+      internalID: -752163705
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_15"
+      name: Boss01_SpecAttack_10
       rect:
         serializedVersion: 2
         x: 0
-        y: 2
-        width: 296
-        height: 280
-      alignment: 7
+        y: 280.5
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -645,21 +535,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d488f70f6f0a0ad43aba9ae6c74b7d18
-      internalID: -7505173975610732667
+      spriteID: 6a768111473eed04ebeec9aad4276478
+      internalID: 1887898801
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_16"
+      name: Boss01_SpecAttack_11
       rect:
         serializedVersion: 2
-        x: 296
-        y: 2
-        width: 264
-        height: 281
-      alignment: 7
+        x: 280.4
+        y: 280.5
+        width: 280.4
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -667,21 +557,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a788049800cdba346b35815b5d51aa98
-      internalID: 2927788802432736230
+      spriteID: 8f8c3896565c96240891a216cc713d05
+      internalID: -1552666807
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_17"
+      name: Boss01_SpecAttack_12
       rect:
         serializedVersion: 2
-        x: 560
-        y: 2
-        width: 280
-        height: 280
-      alignment: 7
+        x: 560.8
+        y: 280.5
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -689,21 +579,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 50bef6555e98a3944bbe3b7aad23086d
-      internalID: -4914980841899758073
+      spriteID: 05280ff31e092e34087f982c92f1ba11
+      internalID: 1312595376
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_18"
+      name: Boss01_SpecAttack_13
       rect:
         serializedVersion: 2
-        x: 840
-        y: 2
-        width: 280
-        height: 280
-      alignment: 7
+        x: 841.2
+        y: 280.5
+        width: 280.39996
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -711,21 +601,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e38d2588b12d5b458b732ee208100c4
-      internalID: 5283045059497225167
+      spriteID: 26bae503782b25349aa1561b8e1f13cc
+      internalID: -320794280
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "Armored Dragon\u2019s Violet Orb Attack_19"
+      name: Boss01_SpecAttack_14
       rect:
         serializedVersion: 2
-        x: 1120
-        y: 2
-        width: 280
-        height: 280
-      alignment: 7
+        x: 1121.6
+        y: 280.5
+        width: 280.40002
+        height: 280.5
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -733,8 +623,52 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c091af579c09c634f9101133a575a653
-      internalID: -3748135291767833625
+      spriteID: d563d579554ac4d41aaf3fdf24122d98
+      internalID: -372208389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_SpecAttack_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280.4
+        height: 280.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4771a6d876a91a74586371ebd4893ec6
+      internalID: -578623369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_SpecAttack_16
+      rect:
+        serializedVersion: 2
+        x: 280.4
+        y: 0
+        width: 280.4
+        height: 280.5
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b7378174633df46a1553946ea2da0a
+      internalID: 1084555446
       vertices: []
       indices: 
       edges: []
@@ -775,6 +709,23 @@ TextureImporter:
       "Armored Dragon\u2019s Violet Orb Attack_7": 7085737723320875500
       "Armored Dragon\u2019s Violet Orb Attack_8": 1855308512789923781
       "Armored Dragon\u2019s Violet Orb Attack_9": 4638989800244567388
+      Boss01_SpecAttack_00: -870937054
+      Boss01_SpecAttack_01: -1312178368
+      Boss01_SpecAttack_02: -2103827899
+      Boss01_SpecAttack_03: 1827910526
+      Boss01_SpecAttack_04: -1743281523
+      Boss01_SpecAttack_05: -510618653
+      Boss01_SpecAttack_06: 1906575762
+      Boss01_SpecAttack_07: -694524437
+      Boss01_SpecAttack_08: 826314871
+      Boss01_SpecAttack_09: -752163705
+      Boss01_SpecAttack_10: 1887898801
+      Boss01_SpecAttack_11: -1552666807
+      Boss01_SpecAttack_12: 1312595376
+      Boss01_SpecAttack_13: -320794280
+      Boss01_SpecAttack_14: -372208389
+      Boss01_SpecAttack_15: -578623369
+      Boss01_SpecAttack_16: 1084555446
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

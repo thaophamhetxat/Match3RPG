@@ -336,14 +336,344 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Armored dragon's violet fireball attack-1_0
+      name: Boss01_Attack_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7531356a7b3b08144b62696d277bda37
+      internalID: 688384074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_01
+      rect:
+        serializedVersion: 2
+        x: 280.4
+        y: 228
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bdd8f11aca08cf49a9b326f54c8cd4f
+      internalID: -2135263966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_02
+      rect:
+        serializedVersion: 2
+        x: 560.8
+        y: 228
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e393b74d03f56ca458bec75b96cba47e
+      internalID: -587808970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_03
+      rect:
+        serializedVersion: 2
+        x: 841.2
+        y: 228
+        width: 280.39996
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5493705ac285d2140ac7c3bf42c4e4cb
+      internalID: 2018604017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_04
+      rect:
+        serializedVersion: 2
+        x: 1121.6
+        y: 228
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17cfdad62f9e7b44c8f94d5dbbe4e5cb
+      internalID: 978177912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20f9c2f07c9ae144b2df6f459afeae8
+      internalID: 155041501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_06
+      rect:
+        serializedVersion: 2
+        x: 280.4
+        y: 152
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b505dc334bbfb0c4ea2ed2b1393f7c65
+      internalID: 1128589982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_07
+      rect:
+        serializedVersion: 2
+        x: 560.8
+        y: 152
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57aab699cd3de2745abadb863a8fed09
+      internalID: -2070633377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_08
+      rect:
+        serializedVersion: 2
+        x: 841.2
+        y: 152
+        width: 280.39996
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b76fff5ef8b1c41a6b88ce92a07d5b
+      internalID: -846718603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_09
+      rect:
+        serializedVersion: 2
+        x: 1121.6
+        y: 152
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c971b94e4cd29244bade7b02548f0512
+      internalID: -327310718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e35b3f95b664d74dbce9cecbfa1daa9
+      internalID: -795641740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 280.4
+        y: 76
+        width: 280.4
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc4890a233bf134eb1aa089bf83c0c2
+      internalID: 353801362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_12
+      rect:
+        serializedVersion: 2
+        x: 560.8
+        y: 76
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 258f53038822544479f76408c7617689
+      internalID: 803132725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_13
+      rect:
+        serializedVersion: 2
+        x: 841.2
+        y: 76
+        width: 280.39996
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f448ae00b1d2a4c811219f27bc5ad7
+      internalID: -134694011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_14
+      rect:
+        serializedVersion: 2
+        x: 1121.6
+        y: 76
+        width: 280.40002
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f883b69f2b3004989050d335d14b4e
+      internalID: 280277500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss01_Attack_15
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 280
-        height: 304
-      alignment: 7
+        width: 280.4
+        height: 76
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -351,21 +681,21 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02737b3eb79444244bcadd707423c607
-      internalID: 5733777825864434793
+      spriteID: f37be24a58ea3ee4bb6ca12781153843
+      internalID: 2085480409
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Armored dragon's violet fireball attack-1_1
+      name: Boss01_Attack_16
       rect:
         serializedVersion: 2
-        x: 280
+        x: 280.4
         y: 0
-        width: 280
-        height: 304
-      alignment: 7
+        width: 280.4
+        height: 76
+      alignment: 9
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
@@ -373,74 +703,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 89f83b84594de074599177d58255183e
-      internalID: 7154107602745199539
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Armored dragon's violet fireball attack-1_2
-      rect:
-        serializedVersion: 2
-        x: 560
-        y: 0
-        width: 280
-        height: 304
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b9ad451f1366fb04d9e626d37f310fd4
-      internalID: 2543497726930084072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Armored dragon's violet fireball attack-1_3
-      rect:
-        serializedVersion: 2
-        x: 840
-        y: 0
-        width: 280
-        height: 304
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e82b2450cc10087439f6d6b0a64671e6
-      internalID: -7323881166509414775
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Armored dragon's violet fireball attack-1_4
-      rect:
-        serializedVersion: 2
-        x: 1120
-        y: 0
-        width: 280
-        height: 304
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: f65dd71afa919304d98793e96581032a
-      internalID: 5884769216094706529
+      spriteID: 3c18febca9dc9ba4ca70d042a57f854b
+      internalID: 904200107
       vertices: []
       indices: 
       edges: []
@@ -466,6 +730,23 @@ TextureImporter:
       Armored dragon's violet fireball attack-1_2: 2543497726930084072
       Armored dragon's violet fireball attack-1_3: -7323881166509414775
       Armored dragon's violet fireball attack-1_4: 5884769216094706529
+      Boss01_Attack_00: 688384074
+      Boss01_Attack_01: -2135263966
+      Boss01_Attack_02: -587808970
+      Boss01_Attack_03: 2018604017
+      Boss01_Attack_04: 978177912
+      Boss01_Attack_05: 155041501
+      Boss01_Attack_06: 1128589982
+      Boss01_Attack_07: -2070633377
+      Boss01_Attack_08: -846718603
+      Boss01_Attack_09: -327310718
+      Boss01_Attack_10: -795641740
+      Boss01_Attack_11: 353801362
+      Boss01_Attack_12: 803132725
+      Boss01_Attack_13: -134694011
+      Boss01_Attack_14: 280277500
+      Boss01_Attack_15: 2085480409
+      Boss01_Attack_16: 904200107
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

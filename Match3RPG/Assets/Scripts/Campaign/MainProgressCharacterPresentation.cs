@@ -35,7 +35,7 @@ namespace Match3RPG.Campaign
             fallback.staticCharacterSprite = ResolveStaticCharacterSprite();
             fallback.baseMeditationScale = 1.1f;
             fallback.meditationScaleMultiplier = 1.28f;
-            fallback.mainProgressCharacterOffset = new Vector2(0f, -140f);
+            fallback.mainProgressCharacterOffset = new Vector2(-48f, -67f);
             fallback.lotusAnchor = new Vector2(0.60f, 0.31f);
 
             if (fallback.staticCharacterSprite == null)
